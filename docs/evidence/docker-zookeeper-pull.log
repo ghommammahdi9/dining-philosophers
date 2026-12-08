@@ -1,0 +1,47 @@
+3.9.3: Pulling from library/zookeeper
+60d98d907669: Pulling fs layer
+e24a8b9e652f: Pulling fs layer
+f3929ce9ef98: Pulling fs layer
+1df735f481ad: Pulling fs layer
+5d5a1fad7028: Pulling fs layer
+4d5daaae951d: Pulling fs layer
+1df735f481ad: Waiting
+4c84e0c047d6: Pulling fs layer
+44e707d58767: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+5d5a1fad7028: Waiting
+4d5daaae951d: Waiting
+4c84e0c047d6: Waiting
+6f1a19aedd69: Pulling fs layer
+44e707d58767: Waiting
+4f4fb700ef54: Waiting
+6f1a19aedd69: Waiting
+e24a8b9e652f: Verifying Checksum
+e24a8b9e652f: Download complete
+60d98d907669: Verifying Checksum
+60d98d907669: Download complete
+60d98d907669: Pull complete
+e24a8b9e652f: Pull complete
+f3929ce9ef98: Download complete
+f3929ce9ef98: Pull complete
+5d5a1fad7028: Verifying Checksum
+5d5a1fad7028: Download complete
+1df735f481ad: Download complete
+1df735f481ad: Pull complete
+5d5a1fad7028: Pull complete
+4c84e0c047d6: Verifying Checksum
+4c84e0c047d6: Download complete
+4f4fb700ef54: Verifying Checksum
+4f4fb700ef54: Download complete
+6f1a19aedd69: Download complete
+44e707d58767: Verifying Checksum
+44e707d58767: Download complete
+4d5daaae951d: Download complete
+4d5daaae951d: Pull complete
+4c84e0c047d6: Pull complete
+44e707d58767: Pull complete
+4f4fb700ef54: Pull complete
+6f1a19aedd69: Pull complete
+Digest: sha256:9980cafbff742c15b339811ae829faa61c69154606ec504223560da9d31acd43
+Status: Downloaded newer image for zookeeper:3.9.3
+docker.io/library/zookeeper:3.9.3

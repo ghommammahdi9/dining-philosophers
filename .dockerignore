@@ -1,0 +1,10 @@
+.git
+**/target
+.run
+docs/evidence
+.idea
+docs
+scripts
+k8s
+.github
+README.md

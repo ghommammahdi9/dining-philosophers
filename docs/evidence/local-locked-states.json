@@ -1,0 +1,59 @@
+[
+  {
+    "id": 0,
+    "epoch": "2860c9af-171b-4de2-8cb4-5c675fb9adb7",
+    "mode": "locked",
+    "state": "THINKING",
+    "active": true,
+    "clock": 9,
+    "meals": 2,
+    "waitMillis": 0,
+    "error": "",
+    "monitorFailures": 0,
+    "httpRequests": 15,
+    "admission": {
+      "own": null,
+      "entered": false,
+      "requests": [],
+      "completed": {}
+    }
+  },
+  {
+    "id": 1,
+    "epoch": "2860c9af-171b-4de2-8cb4-5c675fb9adb7",
+    "mode": "locked",
+    "state": "THINKING",
+    "active": true,
+    "clock": 9,
+    "meals": 2,
+    "waitMillis": 0,
+    "error": "",
+    "monitorFailures": 0,
+    "httpRequests": 35,
+    "admission": {
+      "own": null,
+      "entered": false,
+      "requests": [],
+      "completed": {}
+    }
+  },
+  {
+    "id": 2,
+    "epoch": "2860c9af-171b-4de2-8cb4-5c675fb9adb7",
+    "mode": "locked",
+    "state": "THINKING",
+    "active": true,
+    "clock": 9,
+    "meals": 2,
+    "waitMillis": 0,
+    "error": "",
+    "monitorFailures": 0,
+    "httpRequests": 21,
+    "admission": {
+      "own": null,
+      "entered": false,
+      "requests": [],
+      "completed": {}
+    }
+  }
+]

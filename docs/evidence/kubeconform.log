@@ -1,0 +1,4 @@
+Unable to find image 'ghcr.io/yannh/kubeconform:v0.6.7' locally
+docker: Error response from daemon: Get "https://ghcr.io/v2/": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)
+
+Run 'docker run --help' for more information

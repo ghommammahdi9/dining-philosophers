@@ -1,0 +1,128 @@
+{
+  "tests": 45,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "module": "common",
+      "suite": "fr.cytech.common.LamportClockTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "monitor-service",
+      "suite": "fr.cytech.monitor.EventJournalTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "monitor-service",
+      "suite": "fr.cytech.monitor.KafkaMonitoringTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "monitor-service",
+      "suite": "fr.cytech.monitor.MonitorApiTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.AdmissionTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.HttpCohortTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.PhilosopherLifecycleTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.ProtocolFaultTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.TokenBootGuardTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.TokenStoreTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.ZooKeeperDiningTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.graph.GraphAlgorithmsTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.graph.GraphHttpIntegrationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "philosopher-service",
+      "suite": "fr.cytech.philosopher.graph.GraphMasterTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "supervisor-service",
+      "suite": "fr.cytech.supervisor.ForksTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ]
+}

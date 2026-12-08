@@ -1,0 +1,181 @@
+{
+  "mode": "token",
+  "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+  "date_utc": "2026-12-08T10:18:48Z",
+  "seconds": 12.055901375999838,
+  "completed_meals": [
+    10,
+    11,
+    10
+  ],
+  "throughput_per_second": 2.571354810658366,
+  "sampled_wait_mean_ms": 280.60233918128654,
+  "sampled_wait_max_ms": 994,
+  "outgoing_http_requests": 578,
+  "zk_packets_received_delta": 2,
+  "before": [
+    {
+      "id": 0,
+      "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+      "mode": "token",
+      "state": "THINKING",
+      "active": true,
+      "clock": 1,
+      "meals": 0,
+      "waitMillis": 0,
+      "error": "",
+      "monitorFailures": 0,
+      "httpRequests": 0,
+      "admission": {
+        "own": null,
+        "entered": false,
+        "requests": [],
+        "completed": {}
+      }
+    },
+    {
+      "id": 1,
+      "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+      "mode": "token",
+      "state": "THINKING",
+      "active": true,
+      "clock": 1,
+      "meals": 0,
+      "waitMillis": 0,
+      "error": "",
+      "monitorFailures": 0,
+      "httpRequests": 0,
+      "admission": {
+        "own": null,
+        "entered": false,
+        "requests": [],
+        "completed": {}
+      }
+    },
+    {
+      "id": 2,
+      "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+      "mode": "token",
+      "state": "THINKING",
+      "active": true,
+      "clock": 1,
+      "meals": 0,
+      "waitMillis": 0,
+      "error": "",
+      "monitorFailures": 0,
+      "httpRequests": 0,
+      "admission": {
+        "own": null,
+        "entered": false,
+        "requests": [],
+        "completed": {}
+      }
+    }
+  ],
+  "after": [
+    {
+      "id": 0,
+      "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+      "mode": "token",
+      "state": "THINKING",
+      "active": true,
+      "clock": 905,
+      "meals": 10,
+      "waitMillis": 80,
+      "error": "",
+      "monitorFailures": 0,
+      "httpRequests": 190,
+      "admission": {
+        "own": null,
+        "entered": false,
+        "requests": [
+          {
+            "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+            "id": 1,
+            "sequence": 12,
+            "timestamp": 846
+          },
+          {
+            "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+            "id": 2,
+            "sequence": 11,
+            "timestamp": 856
+          }
+        ],
+        "completed": {
+          "1": 11,
+          "2": 10
+        }
+      }
+    },
+    {
+      "id": 1,
+      "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+      "mode": "token",
+      "state": "EATING",
+      "active": true,
+      "clock": 917,
+      "meals": 11,
+      "waitMillis": 344,
+      "error": "",
+      "monitorFailures": 0,
+      "httpRequests": 163,
+      "admission": {
+        "own": {
+          "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+          "id": 1,
+          "sequence": 12,
+          "timestamp": 846
+        },
+        "entered": true,
+        "requests": [
+          {
+            "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+            "id": 2,
+            "sequence": 11,
+            "timestamp": 856
+          }
+        ],
+        "completed": {
+          "2": 10,
+          "0": 10
+        }
+      }
+    },
+    {
+      "id": 2,
+      "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+      "mode": "token",
+      "state": "HUNGRY",
+      "active": true,
+      "clock": 918,
+      "meals": 10,
+      "waitMillis": 350,
+      "error": "",
+      "monitorFailures": 0,
+      "httpRequests": 225,
+      "admission": {
+        "own": {
+          "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+          "id": 2,
+          "sequence": 11,
+          "timestamp": 856
+        },
+        "entered": false,
+        "requests": [
+          {
+            "epoch": "7245485c-fe45-4c0c-b027-c52b3b01eaad",
+            "id": 1,
+            "sequence": 12,
+            "timestamp": 846
+          }
+        ],
+        "completed": {
+          "0": 10,
+          "1": 11
+        }
+      }
+    }
+  ],
+  "limits": "Échantillons des dernières attentes, pas distribution par repas ; lectures HTTP successives ; paquets ZooKeeper et requêtes HTTP ne sont pas unités comparables. Pas de preuve formelle ni benchmark JMH. Charge Kafka incluse."
+}

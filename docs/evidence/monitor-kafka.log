@@ -1,0 +1,361 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] dining-philosophers                                                [pom]
+[INFO] common                                                             [jar]
+[INFO] monitor-service                                                    [jar]
+[INFO] 
+[INFO] -------------------< fr.cytech:dining-philosophers >--------------------
+[INFO] Building dining-philosophers 1.0.0                                 [1/3]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --------------------------< fr.cytech:common >--------------------------
+[INFO] Building common 1.0.0                                              [2/3]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ common ---
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/common/src/main/resources
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/common/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:compile (default-compile) @ common ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ common ---
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/common/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:testCompile (default-testCompile) @ common ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.5.4:test (default-test) @ common ---
+[INFO] 
+[INFO] ---------------------< fr.cytech:monitor-service >----------------------
+[INFO] Building monitor-service 1.0.0                                     [3/3]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ monitor-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:compile (default-compile) @ monitor-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ monitor-service ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:testCompile (default-testCompile) @ monitor-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.5.4:test (default-test) @ monitor-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running fr.cytech.monitor.KafkaMonitoringTest
+11:10:52.866 [main] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+11:10:52.869 [main] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+11:10:52.884 [main] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.3
+11:10:52.960 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+11:10:53.121 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+11:10:53.122 [main] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+11:10:53.137 [main] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.1.3
+  API Version: 1.52
+  Operating System: Ubuntu 24.04.3 LTS
+  Total Memory: 15448 MB
+11:10:53.160 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+11:10:53.165 [main] INFO org.testcontainers.utility.RegistryAuthLocator -- Failure when attempting to lookup auth config. Please ignore if you don't have images in an authenticated registry. Details: (dockerImageName: testcontainers/ryuk:0.12.0, configFile: /home/cytech/.docker/config.json, configEnv: DOCKER_AUTH_CONFIG). Falling back to docker-java default behaviour. Exception message: Status 404: No config supplied. Checked in order: /home/cytech/.docker/config.json (file not found), DOCKER_AUTH_CONFIG (not set)
+11:10:53.246 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: f0b0b2b85e4cde722513c80e642c092714e3fa14c39514dbd09da493be69494e
+11:10:53.722 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT0.56173076S
+11:10:53.725 [main] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+11:10:53.726 [main] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+11:10:53.726 [main] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+11:10:53.726 [main] INFO tc.apache/kafka:3.9.1 -- Creating container for image: apache/kafka:3.9.1
+11:10:53.757 [main] INFO tc.apache/kafka:3.9.1 -- Container apache/kafka:3.9.1 is starting: aa4adc7007acbd27b40acacdaa14f0eae8ed54ecc2801854af12fea04484332f
+11:10:57.241 [main] INFO tc.apache/kafka:3.9.1 -- Container apache/kafka:3.9.1 started in PT3.514931865S
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2026-12-08T11:10:57.482+01:00  INFO 45945 --- [monitor-service] [           main] o.a.maven.surefire.booter.ForkedBooter   : Starting ForkedBooter v3.5.4 using Java 21.0.10 with PID 45945 (started by cytech in /home/cytech/IdeaProjects/dining-philosophers/monitor-service)
+2026-12-08T11:10:57.484+01:00  INFO 45945 --- [monitor-service] [           main] o.a.maven.surefire.booter.ForkedBooter   : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T11:10:58.133+01:00  INFO 45945 --- [monitor-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-08T11:10:58.141+01:00  INFO 45945 --- [monitor-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T11:10:58.141+01:00  INFO 45945 --- [monitor-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-12-08T11:10:58.160+01:00  INFO 45945 --- [monitor-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T11:10:58.160+01:00  INFO 45945 --- [monitor-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 643 ms
+2026-12-08T11:10:58.380+01:00  INFO 45945 --- [monitor-service] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-08T11:10:58.644+01:00  INFO 45945 --- [monitor-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-08T11:10:58.695+01:00  INFO 45945 --- [monitor-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 34739 (http) with context path '/'
+2026-12-08T11:10:58.746+01:00  INFO 45945 --- [monitor-service] [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:32769]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-08T11:10:58.805+01:00  INFO 45945 --- [monitor-service] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T11:10:58.903+01:00  INFO 45945 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-08T11:10:58.903+01:00  INFO 45945 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-08T11:10:58.903+01:00  INFO 45945 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796724658902
+2026-12-08T11:10:58.910+01:00  INFO 45945 --- [monitor-service] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Subscribed to topic(s): philosopher-events
+2026-12-08T11:10:58.928+01:00  INFO 45945 --- [monitor-service] [           main] o.a.maven.surefire.booter.ForkedBooter   : Started ForkedBooter in 1.647 seconds (process running for 6.364)
+2026-12-08T11:10:58.964+01:00  INFO 45945 --- [monitor-service] [           main] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:32769]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-08T11:10:58.966+01:00  INFO 45945 --- [monitor-service] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T11:10:58.976+01:00  INFO 45945 --- [monitor-service] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
+2026-12-08T11:10:58.998+01:00  INFO 45945 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-08T11:10:58.998+01:00  INFO 45945 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-08T11:10:58.998+01:00  INFO 45945 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796724658997
+2026-12-08T11:10:59.276+01:00  WARN 45945 --- [monitor-service] [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] The metadata response from the cluster reported a recoverable issue with correlation id 1 : {philosopher-events=UNKNOWN_TOPIC_OR_PARTITION}
+2026-12-08T11:10:59.276+01:00  WARN 45945 --- [monitor-service] [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] The metadata response from the cluster reported a recoverable issue with correlation id 2 : {philosopher-events=UNKNOWN_TOPIC_OR_PARTITION}
+2026-12-08T11:10:59.277+01:00  INFO 45945 --- [monitor-service] [ad | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: 4L6g3nShT-eMCtK--X86sw
+2026-12-08T11:10:59.277+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Cluster ID: 4L6g3nShT-eMCtK--X86sw
+2026-12-08T11:10:59.383+01:00  INFO 45945 --- [monitor-service] [ad | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 0 with epoch 0
+2026-12-08T11:10:59.394+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Discovered group coordinator localhost:32769 (id: 2147483646 rack: null)
+2026-12-08T11:10:59.396+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] (Re-)joining group
+2026-12-08T11:10:59.424+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Request joining group due to: need to re-join with the given member-id: consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1-e16aaa59-20d2-4e04-8501-6e926082ed9c
+2026-12-08T11:10:59.425+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] (Re-)joining group
+2026-12-08T11:10:59.444+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Successfully joined group with generation Generation{generationId=1, memberId='consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1-e16aaa59-20d2-4e04-8501-6e926082ed9c', protocol='range'}
+2026-12-08T11:10:59.447+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Finished assignment for group at generation 1: {consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1-e16aaa59-20d2-4e04-8501-6e926082ed9c=Assignment(partitions=[philosopher-events-0])}
+2026-12-08T11:10:59.471+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Successfully synced group in generation Generation{generationId=1, memberId='consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1-e16aaa59-20d2-4e04-8501-6e926082ed9c', protocol='range'}
+2026-12-08T11:10:59.472+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Notifying assignor about the new Assignment(partitions=[philosopher-events-0])
+2026-12-08T11:10:59.475+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Adding newly assigned partitions: philosopher-events-0
+2026-12-08T11:10:59.489+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Found no committed offset for partition philosopher-events-0
+2026-12-08T11:10:59.505+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Resetting offset for partition philosopher-events-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32769 (id: 1 rack: null)], epoch=0}}.
+2026-12-08T11:10:59.506+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b: partitions assigned: [philosopher-events-0]
+2026-12-08T11:10:59.708+01:00  INFO 45945 --- [monitor-service] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2026-12-08T11:10:59.714+01:00  INFO 45945 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-08T11:10:59.715+01:00  INFO 45945 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-08T11:10:59.715+01:00  INFO 45945 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-08T11:10:59.715+01:00  INFO 45945 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-08T11:10:59.716+01:00  INFO 45945 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for producer-1 unregistered
+2026-12-08T11:10:59.722+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Revoke previously assigned partitions philosopher-events-0
+2026-12-08T11:10:59.723+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b: partitions revoked: [philosopher-events-0]
+2026-12-08T11:10:59.724+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Member consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1-e16aaa59-20d2-4e04-8501-6e926082ed9c sending LeaveGroup request to coordinator localhost:32769 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-12-08T11:10:59.725+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-08T11:10:59.725+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Request joining group due to: consumer pro-actively leaving the group
+2026-12-08T11:10:59.725+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Unsubscribed all topics or patterns and assigned partitions
+2026-12-08T11:10:59.726+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-08T11:10:59.727+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1, groupId=monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b] Request joining group due to: consumer pro-actively leaving the group
+2026-12-08T11:11:00.068+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-08T11:11:00.068+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-08T11:11:00.068+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-08T11:11:00.068+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-08T11:11:00.073+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b-1 unregistered
+2026-12-08T11:11:00.074+01:00  INFO 45945 --- [monitor-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : monitor-test-640995e7-4999-4ea3-b9b8-08ed47f12c3b: Consumer stopped
+2026-12-08T11:11:00.076+01:00  INFO 45945 --- [monitor-service] [           main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-08T11:11:00.078+01:00  INFO 45945 --- [monitor-service] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.497 s -- in fr.cytech.monitor.KafkaMonitoringTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for dining-philosophers 1.0.0:
+[INFO] 
+[INFO] dining-philosophers ................................ SUCCESS [  0.002 s]
+[INFO] common ............................................. SUCCESS [  0.463 s]
+[INFO] monitor-service .................................... SUCCESS [  8.351 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.961 s
+[INFO] Finished at: 2026-12-08T11:11:00+01:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,2 @@
+INTERBLOCAGE : {'forks': [0, 1, 2], 'deadlock': True}
+ANNULATION CONTRÔLÉE DES ATTENTES : {'forks': [-1, -1, -1], 'deadlock': False}

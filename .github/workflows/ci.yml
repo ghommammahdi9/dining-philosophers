@@ -1,0 +1,44 @@
+name: Vérification du projet
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  java:
+    runs-on: ubuntu-latest
+    env:
+      RUN_KAFKA_TESTS: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      - run: mvn -B verify
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapports-tests
+          path: '**/target/surefire-reports/'
+  images:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        module: [philosopher-service, supervisor-service, monitor-service]
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --build-arg MODULE=${{ matrix.module }} -t dining-${{ matrix.module }}:ci .
+  deployment-config:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: EPOCH=ci-validation docker compose config --quiet
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validation stricte des schémas Kubernetes
+        run: |
+          python -m pip install -r scripts/requirements-validation.txt
+          python scripts/validate-configs.py

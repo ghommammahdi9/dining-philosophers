@@ -1,0 +1,21 @@
+{
+  "8180": {
+    "status": "UP"
+  },
+  "8181": {
+    "status": "UP",
+    "groups": [
+      "liveness",
+      "readiness"
+    ]
+  },
+  "8200": {
+    "status": "UP"
+  },
+  "8201": {
+    "status": "UP"
+  },
+  "8202": {
+    "status": "UP"
+  }
+}

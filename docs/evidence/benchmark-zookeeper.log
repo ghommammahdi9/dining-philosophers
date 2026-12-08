@@ -1,0 +1,17 @@
+{
+  "mode": "zookeeper",
+  "epoch": "485cbaed-77db-4a66-bc3f-cdd5aceaf1e3",
+  "date_utc": "2026-12-08T10:19:42Z",
+  "seconds": 12.131760260000192,
+  "completed_meals": [
+    13,
+    12,
+    12
+  ],
+  "throughput_per_second": 3.049845958627558,
+  "sampled_wait_mean_ms": 97.09356725146199,
+  "sampled_wait_max_ms": 397,
+  "outgoing_http_requests": 0,
+  "zk_packets_received_delta": 286,
+  "limits": "Échantillons des dernières attentes, pas distribution par repas ; lectures HTTP successives ; paquets ZooKeeper et requêtes HTTP ne sont pas unités comparables. Pas de preuve formelle ni benchmark JMH. Charge Kafka incluse."
+}

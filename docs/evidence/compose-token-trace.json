@@ -1,0 +1,1219 @@
+{
+  "states": {
+    "0": {
+      "id": 0,
+      "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+      "mode": "token",
+      "state": "THINKING",
+      "active": true,
+      "clock": 1229,
+      "meals": 12,
+      "waitMillis": 292,
+      "error": "",
+      "monitorFailures": 0,
+      "admission": {
+        "own": null,
+        "entered": false,
+        "requests": [
+          {
+            "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+            "id": 1,
+            "sequence": 14,
+            "timestamp": 1156
+          },
+          {
+            "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+            "id": 2,
+            "sequence": 14,
+            "timestamp": 1182
+          }
+        ],
+        "completed": {
+          "1": 13,
+          "2": 13
+        }
+      }
+    },
+    "1": {
+      "id": 1,
+      "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+      "mode": "token",
+      "state": "EATING",
+      "active": true,
+      "clock": 1243,
+      "meals": 13,
+      "waitMillis": 434,
+      "error": "",
+      "monitorFailures": 0,
+      "admission": {
+        "own": {
+          "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+          "id": 1,
+          "sequence": 14,
+          "timestamp": 1156
+        },
+        "entered": true,
+        "requests": [
+          {
+            "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+            "id": 2,
+            "sequence": 14,
+            "timestamp": 1182
+          }
+        ],
+        "completed": {
+          "0": 12,
+          "2": 13
+        }
+      }
+    },
+    "2": {
+      "id": 2,
+      "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+      "mode": "token",
+      "state": "HUNGRY",
+      "active": true,
+      "clock": 1244,
+      "meals": 13,
+      "waitMillis": 289,
+      "error": "",
+      "monitorFailures": 0,
+      "admission": {
+        "own": {
+          "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+          "id": 2,
+          "sequence": 14,
+          "timestamp": 1182
+        },
+        "entered": false,
+        "requests": [
+          {
+            "epoch": "1b746186-56e0-471c-900f-036e0ca89d03",
+            "id": 1,
+            "sequence": 14,
+            "timestamp": 1156
+          }
+        ],
+        "completed": {
+          "1": 13,
+          "0": 12
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:1",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 1,
+      "physicalTime": 1796724928532
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:1",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 1,
+      "physicalTime": 1796724928546
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:1",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 1,
+      "physicalTime": 1796724928554
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:2",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 2,
+      "physicalTime": 1796724929253
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:2",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 6,
+      "physicalTime": 1796724929399
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:2",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 8,
+      "physicalTime": 1796724929439
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:3",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 26,
+      "physicalTime": 1796724929595
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:4",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 63,
+      "physicalTime": 1796724929892
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:5",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 67,
+      "physicalTime": 1796724929909
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:6",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 83,
+      "physicalTime": 1796724930302
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:3",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 84,
+      "physicalTime": 1796724930018
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:4",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 117,
+      "physicalTime": 1796724930417
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:5",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 121,
+      "physicalTime": 1796724930429
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:3",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 136,
+      "physicalTime": 1796724930526
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:6",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 139,
+      "physicalTime": 1796724931191
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:4",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 151,
+      "physicalTime": 1796724930749
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:5",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 153,
+      "physicalTime": 1796724930763
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:7",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 165,
+      "physicalTime": 1796724930851
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:8",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 166,
+      "physicalTime": 1796724931095
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:9",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 168,
+      "physicalTime": 1796724931107
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:6",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 171,
+      "physicalTime": 1796724931276
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:7",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 182,
+      "physicalTime": 1796724931283
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:10",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 186,
+      "physicalTime": 1796724931721
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:8",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 199,
+      "physicalTime": 1796724931537
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:9",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 201,
+      "physicalTime": 1796724931547
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:7",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 213,
+      "physicalTime": 1796724931645
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:8",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 218,
+      "physicalTime": 1796724931767
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:9",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 220,
+      "physicalTime": 1796724931779
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:10",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 220,
+      "physicalTime": 1796724932330
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:11",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 232,
+      "physicalTime": 1796724931871
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:12",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 233,
+      "physicalTime": 1796724932004
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:13",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 235,
+      "physicalTime": 1796724932016
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:10",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 238,
+      "physicalTime": 1796724932468
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:11",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 247,
+      "physicalTime": 1796724932420
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:14",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 250,
+      "physicalTime": 1796724932576
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:12",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 272,
+      "physicalTime": 1796724932715
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:13",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 276,
+      "physicalTime": 1796724932725
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:14",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 289,
+      "physicalTime": 1796724933003
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:11",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 290,
+      "physicalTime": 1796724932798
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:12",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 325,
+      "physicalTime": 1796724933179
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:13",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 331,
+      "physicalTime": 1796724933190
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:14",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 343,
+      "physicalTime": 1796724933684
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:15",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 343,
+      "physicalTime": 1796724933268
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:16",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 370,
+      "physicalTime": 1796724933648
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:17",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 372,
+      "physicalTime": 1796724933658
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:15",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 388,
+      "physicalTime": 1796724933750
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:18",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 390,
+      "physicalTime": 1796724934179
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:16",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 409,
+      "physicalTime": 1796724934069
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:17",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 413,
+      "physicalTime": 1796724934080
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:15",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 423,
+      "physicalTime": 1796724934158
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:18",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 427,
+      "physicalTime": 1796724934554
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:16",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 448,
+      "physicalTime": 1796724934526
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:17",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 450,
+      "physicalTime": 1796724934535
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:19",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 466,
+      "physicalTime": 1796724934628
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:18",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 468,
+      "physicalTime": 1796724935146
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:20",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 479,
+      "physicalTime": 1796724934809
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:21",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 481,
+      "physicalTime": 1796724934817
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:19",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 493,
+      "physicalTime": 1796724934910
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:20",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 494,
+      "physicalTime": 1796724935148
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:21",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 498,
+      "physicalTime": 1796724935163
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:22",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 500,
+      "physicalTime": 1796724935524
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:19",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 508,
+      "physicalTime": 1796724935234
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:20",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 509,
+      "physicalTime": 1796724935460
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:21",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 511,
+      "physicalTime": 1796724935471
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:22",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 514,
+      "physicalTime": 1796724935692
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:23",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 523,
+      "physicalTime": 1796724935610
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:24",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 528,
+      "physicalTime": 1796724935750
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:22",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 529,
+      "physicalTime": 1796724935972
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:25",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 532,
+      "physicalTime": 1796724935760
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:23",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 542,
+      "physicalTime": 1796724935837
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:24",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 549,
+      "physicalTime": 1796724936065
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:25",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 553,
+      "physicalTime": 1796724936074
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:23",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 563,
+      "physicalTime": 1796724936148
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:24",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 564,
+      "physicalTime": 1796724936365
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:26",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 565,
+      "physicalTime": 1796724936429
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:25",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 566,
+      "physicalTime": 1796724936376
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:26",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 571,
+      "physicalTime": 1796724936519
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:27",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 578,
+      "physicalTime": 1796724936513
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:28",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 593,
+      "physicalTime": 1796724936728
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:29",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 597,
+      "physicalTime": 1796724936737
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:27",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 607,
+      "physicalTime": 1796724936813
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:30",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 608,
+      "physicalTime": 1796724937002
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:26",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 612,
+      "physicalTime": 1796724937034
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:28",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 630,
+      "physicalTime": 1796724937164
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:29",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 632,
+      "physicalTime": 1796724937172
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:31",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 649,
+      "physicalTime": 1796724937262
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:30",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 649,
+      "physicalTime": 1796724937397
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:32",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 656,
+      "physicalTime": 1796724937374
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:33",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 660,
+      "physicalTime": 1796724937383
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:27",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 674,
+      "physicalTime": 1796724937451
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:34",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 676,
+      "physicalTime": 1796724937886
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:28",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 691,
+      "physicalTime": 1796724937681
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:29",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 693,
+      "physicalTime": 1796724937690
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:31",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 705,
+      "physicalTime": 1796724937781
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:32",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 708,
+      "physicalTime": 1796724937903
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:33",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 710,
+      "physicalTime": 1796724937911
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:35",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 722,
+      "physicalTime": 1796724938004
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:34",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 723,
+      "physicalTime": 1796724938188
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:30",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 730,
+      "physicalTime": 1796724938378
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:36",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 733,
+      "physicalTime": 1796724938295
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:37",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 735,
+      "physicalTime": 1796724938302
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:35",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 747,
+      "physicalTime": 1796724938384
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:38",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 750,
+      "physicalTime": 1796724938508
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:36",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 762,
+      "physicalTime": 1796724938538
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:37",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 764,
+      "physicalTime": 1796724938546
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:31",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 781,
+      "physicalTime": 1796724938638
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:38",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 781,
+      "physicalTime": 1796724938913
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:32",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 796,
+      "physicalTime": 1796724938859
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:33",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 798,
+      "physicalTime": 1796724938867
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:39",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 814,
+      "physicalTime": 1796724938954
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:34",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 816,
+      "physicalTime": 1796724939517
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:40",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 837,
+      "physicalTime": 1796724939294
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:41",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 839,
+      "physicalTime": 1796724939302
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:39",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 851,
+      "physicalTime": 1796724939390
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:42",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 856,
+      "physicalTime": 1796724939617
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:40",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 856,
+      "physicalTime": 1796724939563
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:41",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 858,
+      "physicalTime": 1796724939571
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:35",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 874,
+      "physicalTime": 1796724939658
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:42",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 875,
+      "physicalTime": 1796724940050
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:36",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 897,
+      "physicalTime": 1796724939985
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:37",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 899,
+      "physicalTime": 1796724939992
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:43",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 913,
+      "physicalTime": 1796724940081
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:38",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 917,
+      "physicalTime": 1796724940463
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:44",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 924,
+      "physicalTime": 1796724940224
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:45",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 926,
+      "physicalTime": 1796724940234
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:43",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 938,
+      "physicalTime": 1796724940307
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:46",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 941,
+      "physicalTime": 1796724940489
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:44",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 971,
+      "physicalTime": 1796724940696
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:45",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 975,
+      "physicalTime": 1796724940704
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:39",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 989,
+      "physicalTime": 1796724940778
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:46",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 991,
+      "physicalTime": 1796724941253
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:40",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 1004,
+      "physicalTime": 1796724940985
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:41",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 1008,
+      "physicalTime": 1796724940994
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:47",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 1018,
+      "physicalTime": 1796724941063
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:42",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 1021,
+      "physicalTime": 1796724941277
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:48",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 1039,
+      "physicalTime": 1796724941402
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:49",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 1043,
+      "physicalTime": 1796724941410
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:47",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 1058,
+      "physicalTime": 1796724941484
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:50",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 1060,
+      "physicalTime": 1796724942059
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:48",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 1083,
+      "physicalTime": 1796724941841
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:49",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 1085,
+      "physicalTime": 1796724941850
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:43",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 1097,
+      "physicalTime": 1796724941933
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:50",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 1103,
+      "physicalTime": 1796724942377
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:44",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 1106,
+      "physicalTime": 1796724942161
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:45",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 1108,
+      "physicalTime": 1796724942168
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:51",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 1120,
+      "physicalTime": 1796724942260
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:46",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 1126,
+      "physicalTime": 1796724942663
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:52",
+      "philosopherId": 1,
+      "state": "DONE",
+      "clock": 1133,
+      "physicalTime": 1796724942563
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:53",
+      "philosopherId": 1,
+      "state": "THINKING",
+      "clock": 1137,
+      "physicalTime": 1796724942571
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:51",
+      "philosopherId": 2,
+      "state": "EATING",
+      "clock": 1149,
+      "physicalTime": 1796724942667
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:54",
+      "philosopherId": 1,
+      "state": "HUNGRY",
+      "clock": 1155,
+      "physicalTime": 1796724942951
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:52",
+      "philosopherId": 2,
+      "state": "DONE",
+      "clock": 1164,
+      "physicalTime": 1796724942853
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:53",
+      "philosopherId": 2,
+      "state": "THINKING",
+      "clock": 1166,
+      "physicalTime": 1796724942861
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:47",
+      "philosopherId": 0,
+      "state": "EATING",
+      "clock": 1180,
+      "physicalTime": 1796724942956
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:2:54",
+      "philosopherId": 2,
+      "state": "HUNGRY",
+      "clock": 1181,
+      "physicalTime": 1796724943142
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:48",
+      "philosopherId": 0,
+      "state": "DONE",
+      "clock": 1213,
+      "physicalTime": 1796724943309
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:49",
+      "philosopherId": 0,
+      "state": "THINKING",
+      "clock": 1219,
+      "physicalTime": 1796724943319
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:0:50",
+      "philosopherId": 0,
+      "state": "HUNGRY",
+      "clock": 1230,
+      "physicalTime": 1796724943573
+    },
+    {
+      "eventId": "1b746186-56e0-471c-900f-036e0ca89d03:1:55",
+      "philosopherId": 1,
+      "state": "EATING",
+      "clock": 1231,
+      "physicalTime": 1796724943386
+    }
+  ]
+}

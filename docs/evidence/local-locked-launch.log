@@ -1,0 +1,2 @@
+Cohorte 2860c9af-171b-4de2-8cb4-5c675fb9adb7 prête. Tableau de bord : http://localhost:8181
+Démarrer : curl -X POST "http://localhost:8181/api/cohort/start?mode=locked"

@@ -1,0 +1,12 @@
+Namespace dining VALIDE schéma 1.31
+ConfigMap dining-config VALIDE schéma 1.31
+Service supervisor VALIDE schéma 1.31
+Deployment supervisor VALIDE schéma 1.31
+Service monitor VALIDE schéma 1.31
+Deployment monitor VALIDE schéma 1.31
+Service zookeeper VALIDE schéma 1.31
+Deployment zookeeper VALIDE schéma 1.31
+Service kafka VALIDE schéma 1.31
+Deployment kafka VALIDE schéma 1.31
+Service philosopher VALIDE schéma 1.31
+StatefulSet philosopher VALIDE schéma 1.31

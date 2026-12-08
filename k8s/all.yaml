@@ -1,0 +1,350 @@
+# Cohorte fixe de trois philosophes. Ne jamais scaler ou redémarrer individuellement en mode jetons.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: dining
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: dining-config
+  namespace: dining
+data:
+  MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED: "true"
+  APP_PEERS: http://philosopher-0.philosopher:8080,http://philosopher-1.philosopher:8080,http://philosopher-2.philosopher:8080
+  APP_SUPERVISOR: http://supervisor:8080
+  APP_MONITOR: http://monitor:8080
+  APP_ZK: zookeeper:2181
+  APP_GUARD_DIR: /state/java-guards
+  APP_EPOCH: change-this-to-a-fresh-uuid-before-first-deployment
+  APP_KAFKA_ENABLED: 'true'
+  SPRING_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: supervisor
+  namespace: dining
+spec:
+  selector:
+    app: supervisor
+  ports:
+  - name: http
+    port: 8080
+    targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: supervisor
+  namespace: dining
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: supervisor
+  template:
+    metadata:
+      labels:
+        app: supervisor
+    spec:
+      containers:
+      - name: supervisor
+        image: dining-supervisor:local
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8080
+        env:
+        - name: SERVER_PORT
+          value: '8080'
+        - name: APP_COUNT
+          value: '3'
+        resources:
+          requests:
+            cpu: 100m
+            memory: 192Mi
+          limits:
+            cpu: '1'
+            memory: 768Mi
+        envFrom:
+        - configMapRef:
+            name: dining-config
+        readinessProbe:
+          httpGet:
+            path: /actuator/health/readiness
+            port: 8080
+          initialDelaySeconds: 15
+          periodSeconds: 5
+        livenessProbe:
+          httpGet:
+            path: /actuator/health/liveness
+            port: 8080
+          initialDelaySeconds: 45
+          periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: monitor
+  namespace: dining
+spec:
+  selector:
+    app: monitor
+  ports:
+  - name: http
+    port: 8080
+    targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: monitor
+  namespace: dining
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: monitor
+  template:
+    metadata:
+      labels:
+        app: monitor
+    spec:
+      containers:
+      - name: monitor
+        image: dining-monitor:local
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8080
+        env:
+        - name: SERVER_PORT
+          value: '8080'
+        resources:
+          requests:
+            cpu: 100m
+            memory: 192Mi
+          limits:
+            cpu: '1'
+            memory: 768Mi
+        envFrom:
+        - configMapRef:
+            name: dining-config
+        readinessProbe:
+          httpGet:
+            path: /actuator/health/readiness
+            port: 8080
+          initialDelaySeconds: 15
+          periodSeconds: 5
+        livenessProbe:
+          httpGet:
+            path: /actuator/health/liveness
+            port: 8080
+          initialDelaySeconds: 45
+          periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: zookeeper
+  namespace: dining
+spec:
+  selector:
+    app: zookeeper
+  ports:
+  - name: tcp
+    port: 2181
+    targetPort: 2181
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: zookeeper
+  namespace: dining
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: zookeeper
+  template:
+    metadata:
+      labels:
+        app: zookeeper
+    spec:
+      containers:
+      - name: zookeeper
+        image: zookeeper:3.9.3
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 2181
+        env:
+        - name: SERVER_PORT
+          value: '8080'
+        - name: ZOO_4LW_COMMANDS_WHITELIST
+          value: ruok,srvr,mntr
+        resources:
+          requests:
+            cpu: 100m
+            memory: 192Mi
+          limits:
+            cpu: '1'
+            memory: 768Mi
+        readinessProbe:
+          tcpSocket:
+            port: 2181
+          initialDelaySeconds: 15
+          periodSeconds: 5
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: kafka
+  namespace: dining
+spec:
+  selector:
+    app: kafka
+  ports:
+  - name: tcp
+    port: 9092
+    targetPort: 9092
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kafka
+  namespace: dining
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: kafka
+  template:
+    metadata:
+      labels:
+        app: kafka
+    spec:
+      containers:
+      - name: kafka
+        image: apache/kafka:3.9.1
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 9092
+        env:
+        - name: SERVER_PORT
+          value: '8080'
+        - name: KAFKA_HEAP_OPTS
+          value: -Xms256m -Xmx512m
+        - name: KAFKA_NODE_ID
+          value: '1'
+        - name: KAFKA_PROCESS_ROLES
+          value: broker,controller
+        - name: KAFKA_LISTENERS
+          value: PLAINTEXT://:9092,CONTROLLER://:9093
+        - name: KAFKA_ADVERTISED_LISTENERS
+          value: PLAINTEXT://kafka:9092
+        - name: KAFKA_LISTENER_SECURITY_PROTOCOL_MAP
+          value: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+        - name: KAFKA_CONTROLLER_LISTENER_NAMES
+          value: CONTROLLER
+        - name: KAFKA_CONTROLLER_QUORUM_VOTERS
+          value: 1@kafka:9093
+        - name: KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR
+          value: '1'
+        - name: KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR
+          value: '1'
+        - name: KAFKA_TRANSACTION_STATE_LOG_MIN_ISR
+          value: '1'
+        resources:
+          requests:
+            cpu: 100m
+            memory: 256Mi
+          limits:
+            cpu: '1'
+            memory: 1Gi
+        readinessProbe:
+          tcpSocket:
+            port: 9092
+          initialDelaySeconds: 15
+          periodSeconds: 5
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: philosopher
+  namespace: dining
+spec:
+  selector:
+    app: philosopher
+  ports:
+  - name: http
+    port: 8080
+    targetPort: 8080
+  clusterIP: None
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: philosopher
+  namespace: dining
+spec:
+  serviceName: philosopher
+  replicas: 3
+  podManagementPolicy: Parallel
+  updateStrategy:
+    type: OnDelete
+  selector:
+    matchLabels:
+      app: philosopher
+  template:
+    metadata:
+      labels:
+        app: philosopher
+    spec:
+      securityContext:
+        fsGroup: 10001
+      containers:
+      - name: philosopher
+        image: dining-philosopher:local
+        imagePullPolicy: IfNotPresent
+        command:
+        - /bin/sh
+        - -ec
+        args:
+        - "if [ -e /state/started ]; then\n  echo \"Redémarrage bloqué : état des\
+          \ jetons volatil. Réinitialiser toute la cohorte avec nouvel epoch et nouveaux\
+          \ PVC.\" >&2\n  exit 78\nfi\ntouch /state/started\nexport APP_ID=\"${HOSTNAME##*-}\"\
+          \nexec java -XX:MaxRAMPercentage=70 -jar /app/app.jar\n"
+        envFrom:
+        - configMapRef:
+            name: dining-config
+        env:
+        - name: SERVER_PORT
+          value: '8080'
+        - name: APP_MODE
+          value: spoiled
+        ports:
+        - containerPort: 8080
+        resources:
+          requests:
+            cpu: 100m
+            memory: 192Mi
+          limits:
+            cpu: '1'
+            memory: 768Mi
+        volumeMounts:
+        - name: safety
+          mountPath: /state
+        readinessProbe:
+          httpGet:
+            path: /actuator/health/readiness
+            port: 8080
+          initialDelaySeconds: 15
+          periodSeconds: 5
+  volumeClaimTemplates:
+  - metadata:
+      name: safety
+    spec:
+      accessModes:
+      - ReadWriteOnce
+      resources:
+        requests:
+          storage: 16Mi

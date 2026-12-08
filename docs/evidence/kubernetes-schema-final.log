@@ -1,0 +1,13 @@
+Namespace dining VALIDE schéma1.31 strict
+ConfigMap dining-config VALIDE schéma1.31 strict
+Service supervisor VALIDE schéma1.31 strict
+Deployment supervisor VALIDE schéma1.31 strict
+Service monitor VALIDE schéma1.31 strict
+Deployment monitor VALIDE schéma1.31 strict
+Service zookeeper VALIDE schéma1.31 strict
+Deployment zookeeper VALIDE schéma1.31 strict
+Service kafka VALIDE schéma1.31 strict
+Deployment kafka VALIDE schéma1.31 strict
+Service philosopher VALIDE schéma1.31 strict
+StatefulSet philosopher VALIDE schéma1.31 strict
+12 objets validés. Cette vérification ne prouve pas un déploiement sur cluster.

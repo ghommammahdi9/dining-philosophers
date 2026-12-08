@@ -1,0 +1,59 @@
+[
+  {
+    "id": 0,
+    "epoch": "aecacb9f-5649-4c49-ac8e-f2e7a57d7942",
+    "mode": "spoiled",
+    "state": "THINKING",
+    "active": true,
+    "clock": 9,
+    "meals": 2,
+    "waitMillis": 0,
+    "error": "",
+    "monitorFailures": 0,
+    "httpRequests": 9,
+    "admission": {
+      "own": null,
+      "entered": false,
+      "requests": [],
+      "completed": {}
+    }
+  },
+  {
+    "id": 1,
+    "epoch": "aecacb9f-5649-4c49-ac8e-f2e7a57d7942",
+    "mode": "spoiled",
+    "state": "THINKING",
+    "active": true,
+    "clock": 9,
+    "meals": 2,
+    "waitMillis": 0,
+    "error": "",
+    "monitorFailures": 0,
+    "httpRequests": 9,
+    "admission": {
+      "own": null,
+      "entered": false,
+      "requests": [],
+      "completed": {}
+    }
+  },
+  {
+    "id": 2,
+    "epoch": "aecacb9f-5649-4c49-ac8e-f2e7a57d7942",
+    "mode": "spoiled",
+    "state": "THINKING",
+    "active": true,
+    "clock": 9,
+    "meals": 2,
+    "waitMillis": 0,
+    "error": "",
+    "monitorFailures": 0,
+    "httpRequests": 9,
+    "admission": {
+      "own": null,
+      "entered": false,
+      "requests": [],
+      "completed": {}
+    }
+  }
+]

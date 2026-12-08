@@ -1,0 +1,19 @@
+{
+  "date_utc": "2026-12-08T10:15:48Z",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "master": "http://localhost:8200",
+  "workers": [
+    "http://philosopher-1:8080",
+    "http://philosopher-2:8080"
+  ],
+  "sizes": [
+    100,
+    1000,
+    10000
+  ],
+  "repeats": 3,
+  "edge_factor": 4,
+  "base_seed": 20261208,
+  "measurement": "elapsedNanos serveur hors référence séquentielle ; client inclut HTTP et référence ; échauffement exclu"
+}

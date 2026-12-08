@@ -1,0 +1,2 @@
+Cohorte aecacb9f-5649-4c49-ac8e-f2e7a57d7942 prête. Tableau de bord : http://localhost:8181
+Démarrer : curl -X POST "http://localhost:8181/api/cohort/start?mode=spoiled"

@@ -1,0 +1,4 @@
+Topic: philosopher-events	TopicId: cYAXWJTPR2W-v_Mcc0DXFA	PartitionCount: 3	ReplicationFactor: 1	Configs: 
+	Topic: philosopher-events	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: philosopher-events	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: philosopher-events	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
