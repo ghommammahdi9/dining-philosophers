@@ -1,0 +1,1016 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] dining-philosophers                                                [pom]
+[INFO] common                                                             [jar]
+[INFO] supervisor-service                                                 [jar]
+[INFO] philosopher-service                                                [jar]
+[INFO] monitor-service                                                    [jar]
+[INFO] 
+[INFO] -------------------< fr.cytech:dining-philosophers >--------------------
+[INFO] Building dining-philosophers 1.0.0                                 [1/5]
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --------------------------< fr.cytech:common >--------------------------
+[INFO] Building common 1.0.0                                              [2/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ common ---
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/common/src/main/resources
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/common/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:compile (default-compile) @ common ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ common ---
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/common/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:testCompile (default-testCompile) @ common ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.5.4:test (default-test) @ common ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running fr.cytech.common.LamportClockTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.121 s -- in fr.cytech.common.LamportClockTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- maven-jar-plugin:3.4.2:jar (default-jar) @ common ---
+[INFO] 
+[INFO] --------------------< fr.cytech:supervisor-service >--------------------
+[INFO] Building supervisor-service 1.0.0                                  [3/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ supervisor-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:compile (default-compile) @ supervisor-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ supervisor-service ---
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/supervisor-service/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:testCompile (default-testCompile) @ supervisor-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.5.4:test (default-test) @ supervisor-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running fr.cytech.supervisor.ForksTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 s -- in fr.cytech.supervisor.ForksTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- maven-jar-plugin:3.4.2:jar (default-jar) @ supervisor-service ---
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:3.5.6:repackage (repackage) @ supervisor-service ---
+[INFO] Replacing main artifact /home/cytech/IdeaProjects/dining-philosophers/supervisor-service/target/supervisor-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cytech/IdeaProjects/dining-philosophers/supervisor-service/target/supervisor-service-1.0.0.jar.original
+[INFO] 
+[INFO] -------------------< fr.cytech:philosopher-service >--------------------
+[INFO] Building philosopher-service 1.0.0                                 [4/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ philosopher-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:compile (default-compile) @ philosopher-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ philosopher-service ---
+[INFO] skip non existing resourceDirectory /home/cytech/IdeaProjects/dining-philosophers/philosopher-service/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:testCompile (default-testCompile) @ philosopher-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.5.4:test (default-test) @ philosopher-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running fr.cytech.philosopher.AdmissionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 s -- in fr.cytech.philosopher.AdmissionTest
+[INFO] Running fr.cytech.philosopher.ZooKeeperDiningTest
+13:07:28.159 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Current configuration is at /tmp/zookeeper.configuration12458580581400405198.properties
+13:07:28.167 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- Reading configuration from: /tmp/zookeeper.configuration12458580581400405198.properties
+13:07:28.169 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- clientPortAddress is 0.0.0.0:0
+13:07:28.169 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- secureClientPort is not set
+13:07:28.169 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- observerMasterPort is not set
+13:07:28.169 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ServerID:-1
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- DataDir:/tmp/DirectoryUtils8713990266156176487
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Servers:{}
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ElectionPort:2182
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncLimit:5
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- PeerType:PARTICIPANT
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Distributed:false
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncEnabled:true
+13:07:28.170 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- MetricsProviderClassName:org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:07:28.171 [main] INFO org.apache.curator.test.ZooKeeperServerEmbeddedAdapter -- Configure ZooKeeperServerEmbeddedAdapter with properties: {localSessionsUpgradingEnabled=false, admin.enableServer=false, dataDir=/tmp/DirectoryUtils8713990266156176487, localSessionsEnabled=false, initLimit=10, clientPort=0, tickTime=1000, 4lw.commands.whitelist=*, syncLimit=5, minSessionTimeout=1000}
+13:07:28.176 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Running ZK Server in single STANDALONE MODE
+13:07:28.179 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.snapRetainCount set to 3
+13:07:28.179 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.purgeInterval set to 0
+13:07:28.179 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- Purge task is not scheduled.
+13:07:28.180 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server starting
+13:07:28.180 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServerMain -- Starting server
+13:07:28.190 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerMetrics -- ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@4548b042
+13:07:28.193 [zkservermainrunner] INFO org.apache.zookeeper.server.auth.DigestAuthenticationProvider -- ACL digest algorithm is: SHA1
+13:07:28.194 [zkservermainrunner] INFO org.apache.zookeeper.server.auth.DigestAuthenticationProvider -- zookeeper.DigestAuthenticationProvider.enabled = true
+13:07:28.196 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- zookeeper.snapshot.trust.empty : false
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- 
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --   ______                  _                                          
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --  |___  /                 | |                                         
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --                                               | |                     
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer --                                               |_|                     
+13:07:28.206 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- 
+13:07:28.208 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+13:07:28.208 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:host.name=student-laptop
+13:07:28.208 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.version=21.0.13.1
+13:07:28.208 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.vendor=Ubuntu
+13:07:28.208 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.home=/usr/lib/jvm/java-21-openjdk-amd64
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.class.path=/home/cytech/IdeaProjects/dining-philosophers/philosopher-service/target/test-classes:/home/cytech/IdeaProjects/dining-philosophers/philosopher-service/target/classes:/home/cytech/IdeaProjects/dining-philosophers/common/target/common-1.0.0.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.6/spring-boot-starter-web-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.6/spring-boot-starter-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot/3.5.6/spring-boot-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.6/spring-boot-autoconfigure-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.6/spring-boot-starter-logging-3.5.6.jar:/home/cytech/.m2/repository/ch/qos/logback/logback-classic/1.5.18/logback-classic-1.5.18.jar:/home/cytech/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/cytech/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/cytech/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/cytech/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/cytech/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.6/spring-boot-starter-json-3.5.6.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.19.2/jackson-databind-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.19.2/jackson-annotations-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.19.2/jackson-core-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.2/jackson-datatype-jdk8-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.2/jackson-datatype-jsr310-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.2/jackson-module-parameter-names-2.19.2.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.6/spring-boot-starter-tomcat-3.5.6.jar:/home/cytech/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.46/tomcat-embed-core-10.1.46.jar:/home/cytech/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.46/tomcat-embed-el-10.1.46.jar:/home/cytech/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.46/tomcat-embed-websocket-10.1.46.jar:/home/cytech/.m2/repository/org/springframework/spring-web/6.2.11/spring-web-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-webmvc/6.2.11/spring-webmvc-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-aop/6.2.11/spring-aop-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-expression/6.2.11/spring-expression-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-actuator/3.5.6/spring-boot-starter-actuator-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-actuator-autoconfigure/3.5.6/spring-boot-actuator-autoconfigure-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-actuator/3.5.6/spring-boot-actuator-3.5.6.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-observation/1.15.4/micrometer-observation-1.15.4.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-commons/1.15.4/micrometer-commons-1.15.4.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-jakarta9/1.15.4/micrometer-jakarta9-1.15.4.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-core/1.15.4/micrometer-core-1.15.4.jar:/home/cytech/.m2/repository/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar:/home/cytech/.m2/repository/org/latencyutils/LatencyUtils/2.0.3/LatencyUtils-2.0.3.jar:/home/cytech/.m2/repository/org/springframework/kafka/spring-kafka/3.3.10/spring-kafka-3.3.10.jar:/home/cytech/.m2/repository/org/springframework/spring-context/6.2.11/spring-context-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-messaging/6.2.11/spring-messaging-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-tx/6.2.11/spring-tx-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/retry/spring-retry/2.0.12/spring-retry-2.0.12.jar:/home/cytech/.m2/repository/org/apache/kafka/kafka-clients/3.9.1/kafka-clients-3.9.1.jar:/home/cytech/.m2/repository/com/github/luben/zstd-jni/1.5.6-4/zstd-jni-1.5.6-4.jar:/home/cytech/.m2/repository/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar:/home/cytech/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/cytech/.m2/repository/org/apache/curator/curator-recipes/5.7.1/curator-recipes-5.7.1.jar:/home/cytech/.m2/repository/org/apache/curator/curator-framework/5.7.1/curator-framework-5.7.1.jar:/home/cytech/.m2/repository/org/apache/curator/curator-client/5.7.1/curator-client-5.7.1.jar:/home/cytech/.m2/repository/org/apache/curator/curator-test/5.7.1/curator-test-5.7.1.jar:/home/cytech/.m2/repository/org/apache/zookeeper/zookeeper/3.9.2/zookeeper-3.9.2.jar:/home/cytech/.m2/repository/org/apache/zookeeper/zookeeper-jute/3.9.2/zookeeper-jute-3.9.2.jar:/home/cytech/.m2/repository/org/apache/yetus/audience-annotations/0.12.0/audience-annotations-0.12.0.jar:/home/cytech/.m2/repository/io/netty/netty-handler/4.1.127.Final/netty-handler-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-common/4.1.127.Final/netty-common-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-resolver/4.1.127.Final/netty-resolver-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-buffer/4.1.127.Final/netty-buffer-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-transport/4.1.127.Final/netty-transport-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-transport-native-unix-common/4.1.127.Final/netty-transport-native-unix-common-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-codec/4.1.127.Final/netty-codec-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-transport-native-epoll/4.1.127.Final/netty-transport-native-epoll-4.1.127.Final-linux-x86_64.jar:/home/cytech/.m2/repository/io/netty/netty-transport-classes-epoll/4.1.127.Final/netty-transport-classes-epoll-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-classes/2.0.73.Final/netty-tcnative-classes-2.0.73.Final.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-linux-x86_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-linux-aarch_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-osx-x86_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-osx-aarch_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-windows-x86_64.jar:/home/cytech/.m2/repository/ch/qos/logback/logback-core/1.5.18/logback-core-1.5.18.jar:/home/cytech/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar:/home/cytech/.m2/repository/io/dropwizard/metrics/metrics-core/3.2.5/metrics-core-3.2.5.jar:/home/cytech/.m2/repository/org/xerial/snappy/snappy-java/1.1.10.4/snappy-java-1.1.10.4.jar:/home/cytech/.m2/repository/com/google/guava/guava/32.0.0-jre/guava-32.0.0-jre.jar:/home/cytech/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/home/cytech/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/cytech/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/cytech/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/home/cytech/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/home/cytech/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.jar:/home/cytech/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/cytech/.m2/repository/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar:/home/cytech/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.5.6/spring-boot-starter-test-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-test/3.5.6/spring-boot-test-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.5.6/spring-boot-test-autoconfigure-3.5.6.jar:/home/cytech/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/cytech/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/home/cytech/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/cytech/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/cytech/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/cytech/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/cytech/.m2/repository/org/assertj/assertj-core/3.27.4/assertj-core-3.27.4.jar:/home/cytech/.m2/repository/net/bytebuddy/byte-buddy/1.17.7/byte-buddy-1.17.7.jar:/home/cytech/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/cytech/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.jar:/home/cytech/.m2/repository/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar:/home/cytech/.m2/repository/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.jar:/home/cytech/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar:/home/cytech/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/cytech/.m2/repository/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.jar:/home/cytech/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/cytech/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/cytech/.m2/repository/org/springframework/spring-core/6.2.11/spring-core-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-jcl/6.2.11/spring-jcl-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-test/6.2.11/spring-test-6.2.11.jar:/home/cytech/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.library.path=/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.io.tmpdir=/tmp
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:java.compiler=<NA>
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.name=Linux
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.arch=amd64
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.version=6.8.0-147-generic
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:user.name=cytech
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:user.home=/home/cytech
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:user.dir=/home/cytech/IdeaProjects/dining-philosophers/philosopher-service
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.memory.free=215MB
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.memory.max=3864MB
+13:07:28.209 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Server environment:os.memory.total=244MB
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.enableEagerACLCheck = false
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.digest.enabled = true
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.closeSessionTxn.enabled = true
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.serializeLastProcessedZxid.enabled = true
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.flushDelay = 0 ms
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.maxWriteQueuePollTime = 0 ms
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.maxBatchSize=1000
+13:07:28.210 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- zookeeper.intBufferStartingSizeBytes = 1024
+13:07:28.211 [zkservermainrunner] INFO org.apache.zookeeper.server.BlueThrottle -- Weighed connection throttling is disabled
+13:07:28.212 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.enabled = false
+13:07:28.212 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.schemes = []
+13:07:28.213 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- minSessionTimeout set to 1000 ms
+13:07:28.213 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- maxSessionTimeout set to 20000 ms
+13:07:28.214 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getData response cache size is initialized with value 400.
+13:07:28.214 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getChildren response cache size is initialized with value 400.
+13:07:28.215 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotCapacity = 60
+13:07:28.215 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotDuration = 15
+13:07:28.215 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.maxDepth = 6
+13:07:28.215 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.initialDelay = 5
+13:07:28.215 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.delay = 5
+13:07:28.215 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.enabled = false
+13:07:28.217 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The max bytes for all large requests are set to 104857600
+13:07:28.217 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The large request threshold is set to -1
+13:07:28.217 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Created server with tickTime 1000 ms minSessionTimeout 1000 ms maxSessionTimeout 20000 ms clientPortListenBacklog -1 dataLogdir /tmp/DirectoryUtils8713990266156176487/version-2 snapdir /tmp/DirectoryUtils8713990266156176487/version-2
+13:07:28.223 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerCnxnFactory -- Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+13:07:28.224 [zkservermainrunner] WARN org.apache.zookeeper.server.ServerCnxnFactory -- maxCnxns is not configured, using default value 0.
+13:07:28.226 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 28 worker threads, and 64 kB direct buffers.
+13:07:28.248 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- binding to port 0.0.0.0/0.0.0.0:0
+13:07:28.248 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- bound to port /[0:0:0:0:0:0:0:0]:34449
+13:07:28.263 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:07:28.264 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:07:28.264 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.snapshotSizeFactor = 0.33
+13:07:28.264 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.commitLogCount=500
+13:07:28.269 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.SnapStream -- zookeeper.snapshot.compression.method = CHECKED
+13:07:28.269 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to /tmp/DirectoryUtils8713990266156176487/version-2/snapshot.0
+13:07:28.273 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- Snapshot loaded in 9 ms, highest zxid is 0x0, digest is 1371985504
+13:07:28.274 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to /tmp/DirectoryUtils8713990266156176487/version-2/snapshot.0
+13:07:28.275 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Snapshot taken in 1 ms
+13:07:28.285 [zkservermainrunner] INFO org.apache.zookeeper.server.RequestThrottler -- zookeeper.request_throttler.shutdownTimeout = 10000 ms
+13:07:28.289 [ProcessThread(sid:0 cport:34449):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+13:07:28.441 [zkservermainrunner] INFO org.apache.zookeeper.server.ContainerManager -- Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+13:07:28.442 [zkservermainrunner] INFO org.apache.zookeeper.audit.ZKAuditProvider -- ZooKeeper audit is disabled.
+13:07:28.442 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK Server started
+13:07:28.514 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Starting
+13:07:28.517 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:zookeeper.version=3.9.2-e454e8c7283100c7caec6dcae2bc82aaecb63023, built on 2024-02-12 20:59 UTC
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:host.name=student-laptop
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.version=21.0.13.1
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.vendor=Ubuntu
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.home=/usr/lib/jvm/java-21-openjdk-amd64
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.class.path=/home/cytech/IdeaProjects/dining-philosophers/philosopher-service/target/test-classes:/home/cytech/IdeaProjects/dining-philosophers/philosopher-service/target/classes:/home/cytech/IdeaProjects/dining-philosophers/common/target/common-1.0.0.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.6/spring-boot-starter-web-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.6/spring-boot-starter-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot/3.5.6/spring-boot-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.6/spring-boot-autoconfigure-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.6/spring-boot-starter-logging-3.5.6.jar:/home/cytech/.m2/repository/ch/qos/logback/logback-classic/1.5.18/logback-classic-1.5.18.jar:/home/cytech/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/cytech/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/cytech/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/cytech/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/cytech/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.6/spring-boot-starter-json-3.5.6.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.19.2/jackson-databind-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.19.2/jackson-annotations-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.19.2/jackson-core-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.2/jackson-datatype-jdk8-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.2/jackson-datatype-jsr310-2.19.2.jar:/home/cytech/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.2/jackson-module-parameter-names-2.19.2.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.6/spring-boot-starter-tomcat-3.5.6.jar:/home/cytech/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.46/tomcat-embed-core-10.1.46.jar:/home/cytech/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.46/tomcat-embed-el-10.1.46.jar:/home/cytech/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.46/tomcat-embed-websocket-10.1.46.jar:/home/cytech/.m2/repository/org/springframework/spring-web/6.2.11/spring-web-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-webmvc/6.2.11/spring-webmvc-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-aop/6.2.11/spring-aop-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-expression/6.2.11/spring-expression-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-actuator/3.5.6/spring-boot-starter-actuator-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-actuator-autoconfigure/3.5.6/spring-boot-actuator-autoconfigure-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-actuator/3.5.6/spring-boot-actuator-3.5.6.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-observation/1.15.4/micrometer-observation-1.15.4.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-commons/1.15.4/micrometer-commons-1.15.4.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-jakarta9/1.15.4/micrometer-jakarta9-1.15.4.jar:/home/cytech/.m2/repository/io/micrometer/micrometer-core/1.15.4/micrometer-core-1.15.4.jar:/home/cytech/.m2/repository/org/hdrhistogram/HdrHistogram/2.2.2/HdrHistogram-2.2.2.jar:/home/cytech/.m2/repository/org/latencyutils/LatencyUtils/2.0.3/LatencyUtils-2.0.3.jar:/home/cytech/.m2/repository/org/springframework/kafka/spring-kafka/3.3.10/spring-kafka-3.3.10.jar:/home/cytech/.m2/repository/org/springframework/spring-context/6.2.11/spring-context-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-messaging/6.2.11/spring-messaging-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-tx/6.2.11/spring-tx-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/retry/spring-retry/2.0.12/spring-retry-2.0.12.jar:/home/cytech/.m2/repository/org/apache/kafka/kafka-clients/3.9.1/kafka-clients-3.9.1.jar:/home/cytech/.m2/repository/com/github/luben/zstd-jni/1.5.6-4/zstd-jni-1.5.6-4.jar:/home/cytech/.m2/repository/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar:/home/cytech/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/cytech/.m2/repository/org/apache/curator/curator-recipes/5.7.1/curator-recipes-5.7.1.jar:/home/cytech/.m2/repository/org/apache/curator/curator-framework/5.7.1/curator-framework-5.7.1.jar:/home/cytech/.m2/repository/org/apache/curator/curator-client/5.7.1/curator-client-5.7.1.jar:/home/cytech/.m2/repository/org/apache/curator/curator-test/5.7.1/curator-test-5.7.1.jar:/home/cytech/.m2/repository/org/apache/zookeeper/zookeeper/3.9.2/zookeeper-3.9.2.jar:/home/cytech/.m2/repository/org/apache/zookeeper/zookeeper-jute/3.9.2/zookeeper-jute-3.9.2.jar:/home/cytech/.m2/repository/org/apache/yetus/audience-annotations/0.12.0/audience-annotations-0.12.0.jar:/home/cytech/.m2/repository/io/netty/netty-handler/4.1.127.Final/netty-handler-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-common/4.1.127.Final/netty-common-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-resolver/4.1.127.Final/netty-resolver-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-buffer/4.1.127.Final/netty-buffer-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-transport/4.1.127.Final/netty-transport-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-transport-native-unix-common/4.1.127.Final/netty-transport-native-unix-common-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-codec/4.1.127.Final/netty-codec-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-transport-native-epoll/4.1.127.Final/netty-transport-native-epoll-4.1.127.Final-linux-x86_64.jar:/home/cytech/.m2/repository/io/netty/netty-transport-classes-epoll/4.1.127.Final/netty-transport-classes-epoll-4.1.127.Final.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-classes/2.0.73.Final/netty-tcnative-classes-2.0.73.Final.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-linux-x86_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-linux-aarch_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-osx-x86_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-osx-aarch_64.jar:/home/cytech/.m2/repository/io/netty/netty-tcnative-boringssl-static/2.0.73.Final/netty-tcnative-boringssl-static-2.0.73.Final-windows-x86_64.jar:/home/cytech/.m2/repository/ch/qos/logback/logback-core/1.5.18/logback-core-1.5.18.jar:/home/cytech/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar:/home/cytech/.m2/repository/io/dropwizard/metrics/metrics-core/3.2.5/metrics-core-3.2.5.jar:/home/cytech/.m2/repository/org/xerial/snappy/snappy-java/1.1.10.4/snappy-java-1.1.10.4.jar:/home/cytech/.m2/repository/com/google/guava/guava/32.0.0-jre/guava-32.0.0-jre.jar:/home/cytech/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/home/cytech/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/cytech/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/cytech/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/home/cytech/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/home/cytech/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.jar:/home/cytech/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/cytech/.m2/repository/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar:/home/cytech/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.5.6/spring-boot-starter-test-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-test/3.5.6/spring-boot-test-3.5.6.jar:/home/cytech/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.5.6/spring-boot-test-autoconfigure-3.5.6.jar:/home/cytech/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/cytech/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/home/cytech/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/cytech/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/cytech/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/cytech/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/cytech/.m2/repository/org/assertj/assertj-core/3.27.4/assertj-core-3.27.4.jar:/home/cytech/.m2/repository/net/bytebuddy/byte-buddy/1.17.7/byte-buddy-1.17.7.jar:/home/cytech/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/cytech/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.jar:/home/cytech/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.jar:/home/cytech/.m2/repository/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar:/home/cytech/.m2/repository/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.jar:/home/cytech/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar:/home/cytech/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/cytech/.m2/repository/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.jar:/home/cytech/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/cytech/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/cytech/.m2/repository/org/springframework/spring-core/6.2.11/spring-core-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-jcl/6.2.11/spring-jcl-6.2.11.jar:/home/cytech/.m2/repository/org/springframework/spring-test/6.2.11/spring-test-6.2.11.jar:/home/cytech/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.library.path=/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.io.tmpdir=/tmp
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:java.compiler=<NA>
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.name=Linux
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.arch=amd64
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.version=6.8.0-147-generic
+13:07:28.518 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:user.name=cytech
+13:07:28.519 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:user.home=/home/cytech
+13:07:28.519 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:user.dir=/home/cytech/IdeaProjects/dining-philosophers/philosopher-service
+13:07:28.519 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.memory.free=201MB
+13:07:28.519 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.memory.max=3864MB
+13:07:28.519 [main] INFO org.apache.zookeeper.ZooKeeper -- Client environment:os.memory.total=244MB
+13:07:28.520 [main] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:34449 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@6bffbc6d
+13:07:28.525 [main] INFO org.apache.zookeeper.common.X509Util -- Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+13:07:28.644 [main] INFO org.apache.zookeeper.common.X509Util -- Default TLS protocol is TLSv1.3, supported TLS protocols are [TLSv1.3, TLSv1.2, TLSv1.1, TLSv1, SSLv3, SSLv2Hello]
+13:07:28.648 [main] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:07:28.656 [main] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:07:28.660 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:34449.
+13:07:28.660 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:28.662 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- Socket connection established, initiating session, client: /127.0.0.1:34324, server: localhost/127.0.0.1:34449
+13:07:28.666 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Default schema
+13:07:28.675 [SyncThread:0] INFO org.apache.zookeeper.server.persistence.FileTxnLog -- Creating new log file: log.1
+13:07:28.695 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- Session establishment complete on server localhost/127.0.0.1:34449, session id = 0x100005264d70000, negotiated timeout = 6000
+13:07:28.704 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: CONNECTED
+13:07:28.718 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:28.718 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:28.800 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Stopping ZK Server
+13:07:28.800 [ConnnectionExpirer] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- ConnnectionExpirerThread interrupted
+13:07:28.801 [NIOServerCxnFactory.SelectorThread-0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:07:28.801 [NIOServerCxnFactory.AcceptThread:0.0.0.0/0.0.0.0:0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- accept thread exitted run method
+13:07:28.803 [NIOServerCxnFactory.SelectorThread-1] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:07:28.803 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- shutting down
+13:07:28.803 [zkservermainrunner] INFO org.apache.zookeeper.server.RequestThrottler -- Shutting down
+13:07:28.804 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- Draining request throttler queue
+13:07:28.804 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- RequestThrottler shutdown. Dropped 0 requests
+13:07:28.804 [zkservermainrunner] INFO org.apache.zookeeper.server.SessionTrackerImpl -- Shutting down
+13:07:28.804 [zkservermainrunner] INFO org.apache.zookeeper.server.PrepRequestProcessor -- Shutting down
+13:07:28.804 [zkservermainrunner] INFO org.apache.zookeeper.server.SyncRequestProcessor -- Shutting down
+13:07:28.804 [ProcessThread(sid:0 cport:34449):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor exited loop!
+13:07:28.804 [SyncThread:0] INFO org.apache.zookeeper.server.SyncRequestProcessor -- SyncRequestProcessor exited!
+13:07:28.805 [zkservermainrunner] INFO org.apache.zookeeper.server.FinalRequestProcessor -- shutdown of request processor complete
+13:07:28.802 [main-SendThread(127.0.0.1:34449)] WARN org.apache.zookeeper.ClientCnxn -- Session 0x100005264d70000 for server localhost/127.0.0.1:34449, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+org.apache.zookeeper.ClientCnxn$EndOfStreamException: Unable to read additional data from server sessionid 0x100005264d70000, likely server has closed socket
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doIO(ClientCnxnSocketNIO.java:77)
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:350)
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274)
+13:07:28.808 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server died. Requesting stop on JVM
+13:07:28.906 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: SUSPENDED
+13:07:29.511 [SessionTracker] INFO org.apache.zookeeper.server.SessionTrackerImpl -- SessionTrackerImpl exited loop!
+13:07:30.867 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:34449.
+13:07:30.868 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:30.869 [main-SendThread(127.0.0.1:34449)] WARN org.apache.zookeeper.ClientCnxn -- Session 0x100005264d70000 for server localhost/127.0.0.1:34449, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:973)
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344)
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274)
+13:07:32.355 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:34449.
+13:07:32.356 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:32.356 [main-SendThread(127.0.0.1:34449)] WARN org.apache.zookeeper.ClientCnxn -- Session 0x100005264d70000 for server localhost/127.0.0.1:34449, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:973)
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344)
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274)
+13:07:34.180 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:34449.
+13:07:34.181 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:34.182 [main-SendThread(127.0.0.1:34449)] WARN org.apache.zookeeper.ClientCnxn -- Session 0x100005264d70000 for server localhost/127.0.0.1:34449, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:973)
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344)
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274)
+13:07:34.907 [Curator-ConnectionStateManager-0] WARN org.apache.curator.framework.state.ConnectionStateManager -- Session timeout has elapsed while SUSPENDED. Injecting a session expiration. Elapsed ms: 6000. Adjusted session timeout ms: 6000
+13:07:34.908 [Curator-ConnectionStateManager-0] INFO org.apache.zookeeper.ZooKeeperTestable -- injectSessionExpiration() called
+13:07:34.909 [main-EventThread] WARN org.apache.curator.ConnectionState -- Session expired event received
+13:07:34.909 [main-EventThread] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:34449 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@6bffbc6d
+13:07:34.910 [main-EventThread] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:07:34.911 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:07:34.911 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: LOST
+13:07:34.912 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x100005264d70000
+13:07:34.912 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:34449.
+13:07:34.912 [main-SendThread(127.0.0.1:34449)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:34.913 [main-SendThread(127.0.0.1:34449)] WARN org.apache.zookeeper.ClientCnxn -- Session 0x0 for server localhost/127.0.0.1:34449, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+java.net.ConnectException: Connection refused (connect failed)
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:973)
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:344)
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1274)
+13:07:34.914 [Curator-Framework-0] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- backgroundOperationsLoop exiting
+13:07:35.116 [main] INFO org.apache.zookeeper.ZooKeeper -- Session: 0x0 closed
+13:07:35.116 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x0
+13:07:35.122 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Current configuration is at /tmp/zookeeper.configuration5774576459528020101.properties
+13:07:35.122 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- Reading configuration from: /tmp/zookeeper.configuration5774576459528020101.properties
+13:07:35.123 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- clientPortAddress is 0.0.0.0:0
+13:07:35.123 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- secureClientPort is not set
+13:07:35.123 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- observerMasterPort is not set
+13:07:35.123 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ServerID:-1
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- DataDir:/tmp/DirectoryUtils15501439517474278816
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Servers:{}
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ElectionPort:2182
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncLimit:5
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- PeerType:PARTICIPANT
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Distributed:false
+13:07:35.123 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncEnabled:true
+13:07:35.124 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- MetricsProviderClassName:org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:07:35.124 [main] INFO org.apache.curator.test.ZooKeeperServerEmbeddedAdapter -- Configure ZooKeeperServerEmbeddedAdapter with properties: {localSessionsUpgradingEnabled=false, admin.enableServer=false, dataDir=/tmp/DirectoryUtils15501439517474278816, localSessionsEnabled=false, initLimit=10, clientPort=0, tickTime=1000, 4lw.commands.whitelist=*, syncLimit=5, minSessionTimeout=1000}
+13:07:35.124 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Running ZK Server in single STANDALONE MODE
+13:07:35.124 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.snapRetainCount set to 3
+13:07:35.124 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.purgeInterval set to 0
+13:07:35.124 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- Purge task is not scheduled.
+13:07:35.124 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server starting
+13:07:35.125 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServerMain -- Starting server
+13:07:35.125 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerMetrics -- ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@6d9343dd
+13:07:35.125 [zkservermainrunner] INFO org.apache.zookeeper.server.auth.DigestAuthenticationProvider -- zookeeper.DigestAuthenticationProvider.enabled = true
+13:07:35.125 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- zookeeper.snapshot.trust.empty : false
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.enabled = false
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.schemes = []
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- minSessionTimeout set to 1000 ms
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- maxSessionTimeout set to 20000 ms
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getData response cache size is initialized with value 400.
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getChildren response cache size is initialized with value 400.
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotCapacity = 60
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotDuration = 15
+13:07:35.126 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.maxDepth = 6
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.initialDelay = 5
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.delay = 5
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.enabled = false
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The max bytes for all large requests are set to 104857600
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The large request threshold is set to -1
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Created server with tickTime 1000 ms minSessionTimeout 1000 ms maxSessionTimeout 20000 ms clientPortListenBacklog -1 dataLogdir /tmp/DirectoryUtils15501439517474278816/version-2 snapdir /tmp/DirectoryUtils15501439517474278816/version-2
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerCnxnFactory -- Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+13:07:35.127 [zkservermainrunner] WARN org.apache.zookeeper.server.ServerCnxnFactory -- maxCnxns is not configured, using default value 0.
+13:07:35.127 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 28 worker threads, and 64 kB direct buffers.
+13:07:35.128 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- binding to port 0.0.0.0/0.0.0.0:0
+13:07:35.128 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- bound to port /[0:0:0:0:0:0:0:0]:38899
+13:07:35.129 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:07:35.129 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:07:35.130 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.snapshotSizeFactor = 0.33
+13:07:35.130 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.commitLogCount=500
+13:07:35.130 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to /tmp/DirectoryUtils15501439517474278816/version-2/snapshot.0
+13:07:35.131 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- Snapshot loaded in 0 ms, highest zxid is 0x0, digest is 1371985504
+13:07:35.131 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to /tmp/DirectoryUtils15501439517474278816/version-2/snapshot.0
+13:07:35.131 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Snapshot taken in 0 ms
+13:07:35.132 [ProcessThread(sid:0 cport:38899):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+13:07:35.133 [zkservermainrunner] INFO org.apache.zookeeper.server.ContainerManager -- Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+13:07:35.133 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK Server started
+13:07:35.134 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Starting
+13:07:35.135 [main] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:38899 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@3d3ba765
+13:07:35.135 [main] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:07:35.135 [main] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:07:35.136 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Default schema
+13:07:35.136 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:38899.
+13:07:35.136 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:35.137 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- Socket connection established, initiating session, client: /127.0.0.1:59920, server: localhost/127.0.0.1:38899
+13:07:35.139 [SyncThread:0] INFO org.apache.zookeeper.server.persistence.FileTxnLog -- Creating new log file: log.1
+13:07:35.143 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- Session establishment complete on server localhost/127.0.0.1:38899, session id = 0x10000527f9d0000, negotiated timeout = 6000
+13:07:35.143 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: CONNECTED
+13:07:35.147 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:35.147 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:35.189 [main] INFO org.apache.zookeeper.ZooKeeperTestable -- injectSessionExpiration() called
+13:07:35.190 [main-EventThread] WARN org.apache.curator.ConnectionState -- Session expired event received
+13:07:35.190 [main-EventThread] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:38899 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@3d3ba765
+13:07:35.190 [NIOWorkerThread-7] INFO org.apache.zookeeper.server.NIOServerCnxn -- Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:59920, session = 0x10000527f9d0000
+13:07:35.190 [main-EventThread] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:07:35.191 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:07:35.192 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: LOST
+13:07:35.192 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x10000527f9d0000
+13:07:35.192 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:38899.
+13:07:35.192 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:35.193 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- Socket connection established, initiating session, client: /127.0.0.1:59928, server: localhost/127.0.0.1:38899
+13:07:35.196 [main-SendThread(127.0.0.1:38899)] INFO org.apache.zookeeper.ClientCnxn -- Session establishment complete on server localhost/127.0.0.1:38899, session id = 0x10000527f9d0001, negotiated timeout = 6000
+13:07:35.196 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: RECONNECTED
+13:07:35.198 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:35.222 [Curator-Framework-0] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- backgroundOperationsLoop exiting
+13:07:35.328 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x10000527f9d0001
+13:07:35.328 [main] INFO org.apache.zookeeper.ZooKeeper -- Session: 0x10000527f9d0001 closed
+13:07:35.328 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Stopping ZK Server
+13:07:35.329 [ConnnectionExpirer] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- ConnnectionExpirerThread interrupted
+13:07:35.330 [NIOServerCxnFactory.AcceptThread:0.0.0.0/0.0.0.0:0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- accept thread exitted run method
+13:07:35.333 [NIOServerCxnFactory.SelectorThread-1] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:07:35.333 [NIOServerCxnFactory.SelectorThread-0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:07:35.333 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- shutting down
+13:07:35.333 [zkservermainrunner] INFO org.apache.zookeeper.server.RequestThrottler -- Shutting down
+13:07:35.333 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- Draining request throttler queue
+13:07:35.333 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- RequestThrottler shutdown. Dropped 0 requests
+13:07:35.334 [zkservermainrunner] INFO org.apache.zookeeper.server.SessionTrackerImpl -- Shutting down
+13:07:35.334 [zkservermainrunner] INFO org.apache.zookeeper.server.PrepRequestProcessor -- Shutting down
+13:07:35.334 [zkservermainrunner] INFO org.apache.zookeeper.server.SyncRequestProcessor -- Shutting down
+13:07:35.334 [ProcessThread(sid:0 cport:38899):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor exited loop!
+13:07:35.334 [SyncThread:0] INFO org.apache.zookeeper.server.SyncRequestProcessor -- SyncRequestProcessor exited!
+13:07:35.334 [zkservermainrunner] INFO org.apache.zookeeper.server.FinalRequestProcessor -- shutdown of request processor complete
+13:07:35.335 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server died. Requesting stop on JVM
+13:07:35.344 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Current configuration is at /tmp/zookeeper.configuration127042712278429065.properties
+13:07:35.344 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- Reading configuration from: /tmp/zookeeper.configuration127042712278429065.properties
+13:07:35.344 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- clientPortAddress is 0.0.0.0:0
+13:07:35.344 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- secureClientPort is not set
+13:07:35.345 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- observerMasterPort is not set
+13:07:35.345 [main] INFO org.apache.zookeeper.server.quorum.QuorumPeerConfig -- metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ServerID:-1
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- DataDir:/tmp/DirectoryUtils6377477429409148671
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Servers:{}
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ElectionPort:2182
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncLimit:5
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- PeerType:PARTICIPANT
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Distributed:false
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- SyncEnabled:true
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- MetricsProviderClassName:org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+13:07:35.345 [main] INFO org.apache.curator.test.ZooKeeperServerEmbeddedAdapter -- Configure ZooKeeperServerEmbeddedAdapter with properties: {localSessionsUpgradingEnabled=false, admin.enableServer=false, dataDir=/tmp/DirectoryUtils6377477429409148671, localSessionsEnabled=false, initLimit=10, clientPort=0, tickTime=1000, 4lw.commands.whitelist=*, syncLimit=5, minSessionTimeout=1000}
+13:07:35.345 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Running ZK Server in single STANDALONE MODE
+13:07:35.345 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.snapRetainCount set to 3
+13:07:35.345 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- autopurge.purgeInterval set to 0
+13:07:35.345 [main] INFO org.apache.zookeeper.server.DatadirCleanupManager -- Purge task is not scheduled.
+13:07:35.346 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server starting
+13:07:35.346 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServerMain -- Starting server
+13:07:35.346 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerMetrics -- ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@6a3a03c
+13:07:35.347 [zkservermainrunner] INFO org.apache.zookeeper.server.auth.DigestAuthenticationProvider -- zookeeper.DigestAuthenticationProvider.enabled = true
+13:07:35.347 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- zookeeper.snapshot.trust.empty : false
+13:07:35.347 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.enabled = false
+13:07:35.347 [zkservermainrunner] INFO org.apache.zookeeper.server.AuthenticationHelper -- zookeeper.enforce.auth.schemes = []
+13:07:35.347 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- minSessionTimeout set to 1000 ms
+13:07:35.347 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- maxSessionTimeout set to 20000 ms
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getData response cache size is initialized with value 400.
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.ResponseCache -- getChildren response cache size is initialized with value 400.
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotCapacity = 60
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.slotDuration = 15
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.maxDepth = 6
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.initialDelay = 5
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.delay = 5
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.util.RequestPathMetricsCollector -- zookeeper.pathStats.enabled = false
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The max bytes for all large requests are set to 104857600
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- The large request threshold is set to -1
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Created server with tickTime 1000 ms minSessionTimeout 1000 ms maxSessionTimeout 20000 ms clientPortListenBacklog -1 dataLogdir /tmp/DirectoryUtils6377477429409148671/version-2 snapdir /tmp/DirectoryUtils6377477429409148671/version-2
+13:07:35.348 [zkservermainrunner] INFO org.apache.zookeeper.server.ServerCnxnFactory -- Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+13:07:35.348 [zkservermainrunner] WARN org.apache.zookeeper.server.ServerCnxnFactory -- maxCnxns is not configured, using default value 0.
+13:07:35.349 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 28 worker threads, and 64 kB direct buffers.
+13:07:35.349 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- binding to port 0.0.0.0/0.0.0.0:0
+13:07:35.349 [zkservermainrunner] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- bound to port /[0:0:0:0:0:0:0:0]:40871
+13:07:35.350 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:07:35.350 [zkservermainrunner] INFO org.apache.zookeeper.server.watch.WatchManagerFactory -- Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+13:07:35.350 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.snapshotSizeFactor = 0.33
+13:07:35.351 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- zookeeper.commitLogCount=500
+13:07:35.351 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to /tmp/DirectoryUtils6377477429409148671/version-2/snapshot.0
+13:07:35.352 [zkservermainrunner] INFO org.apache.zookeeper.server.ZKDatabase -- Snapshot loaded in 0 ms, highest zxid is 0x0, digest is 1371985504
+13:07:35.352 [zkservermainrunner] INFO org.apache.zookeeper.server.persistence.FileTxnSnapLog -- Snapshotting: 0x0 to /tmp/DirectoryUtils6377477429409148671/version-2/snapshot.0
+13:07:35.352 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- Snapshot taken in 0 ms
+13:07:35.353 [ProcessThread(sid:0 cport:40871):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+13:07:35.354 [zkservermainrunner] INFO org.apache.zookeeper.server.ContainerManager -- Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+13:07:35.354 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK Server started
+13:07:35.355 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Starting
+13:07:35.356 [main] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:40871 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@5c153b9e
+13:07:35.356 [main] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:07:35.357 [main] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:07:35.357 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Default schema
+13:07:35.357 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:40871.
+13:07:35.358 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Starting
+13:07:35.358 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:35.358 [main] INFO org.apache.zookeeper.ZooKeeper -- Initiating client connection, connectString=127.0.0.1:40871 sessionTimeout=6000 watcher=org.apache.curator.ConnectionState@11981797
+13:07:35.358 [main] INFO org.apache.zookeeper.ClientCnxnSocket -- jute.maxbuffer value is 1048575 Bytes
+13:07:35.358 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- Socket connection established, initiating session, client: /127.0.0.1:33218, server: localhost/127.0.0.1:40871
+13:07:35.359 [main] INFO org.apache.zookeeper.ClientCnxn -- zookeeper.request.timeout value is 0. feature enabled=false
+13:07:35.359 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- Opening socket connection to server localhost/127.0.0.1:40871.
+13:07:35.360 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- SASL config status: Will not attempt to authenticate using SASL (unknown error)
+13:07:35.360 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- Socket connection established, initiating session, client: /127.0.0.1:33224, server: localhost/127.0.0.1:40871
+13:07:35.360 [main] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- Default schema
+13:07:35.360 [SyncThread:0] INFO org.apache.zookeeper.server.persistence.FileTxnLog -- Creating new log file: log.1
+13:07:35.364 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- Session establishment complete on server localhost/127.0.0.1:40871, session id = 0x1000052807a0000, negotiated timeout = 6000
+13:07:35.364 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: CONNECTED
+13:07:35.364 [main-SendThread(127.0.0.1:40871)] INFO org.apache.zookeeper.ClientCnxn -- Session establishment complete on server localhost/127.0.0.1:40871, session id = 0x1000052807a0001, negotiated timeout = 6000
+13:07:35.365 [main-EventThread] INFO org.apache.curator.framework.state.ConnectionStateManager -- State change: CONNECTED
+13:07:35.367 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:35.367 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:35.367 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:35.368 [main-EventThread] INFO org.apache.curator.framework.imps.EnsembleTracker -- New config event received: {}
+13:07:35.375 [main-SendThread(127.0.0.1:34449)] WARN org.apache.zookeeper.ClientCnxn -- Session 0x100005264d70000 for server /127.0.0.1:34449, Closing socket connection. Attempting reconnect except it is a SessionExpiredException.
+java.io.IOException: Connection has already been closed and reconnection is not allowed
+	at org.apache.zookeeper.ClientCnxn$SendThread.changeZkState(ClientCnxn.java:983)
+	at org.apache.zookeeper.ClientCnxn$SendThread.startConnect(ClientCnxn.java:1134)
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1192)
+13:07:35.510 [SessionTracker] INFO org.apache.zookeeper.server.SessionTrackerImpl -- SessionTrackerImpl exited loop!
+13:07:35.566 [Curator-Framework-0] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- backgroundOperationsLoop exiting
+13:07:35.670 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x1000052807a0001
+13:07:35.669 [main] INFO org.apache.zookeeper.ZooKeeper -- Session: 0x1000052807a0001 closed
+13:07:35.670 [Curator-Framework-0] INFO org.apache.curator.framework.imps.CuratorFrameworkImpl -- backgroundOperationsLoop exiting
+13:07:35.780 [main-EventThread] INFO org.apache.zookeeper.ClientCnxn -- EventThread shut down for session: 0x1000052807a0000
+13:07:35.780 [main] INFO org.apache.zookeeper.ZooKeeper -- Session: 0x1000052807a0000 closed
+13:07:35.780 [main] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- Stopping ZK Server
+13:07:35.781 [ConnnectionExpirer] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- ConnnectionExpirerThread interrupted
+13:07:35.782 [NIOServerCxnFactory.SelectorThread-0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:07:35.782 [NIOServerCxnFactory.AcceptThread:0.0.0.0/0.0.0.0:0] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- accept thread exitted run method
+13:07:35.783 [NIOServerCxnFactory.SelectorThread-1] INFO org.apache.zookeeper.server.NIOServerCnxnFactory -- selector thread exitted run method
+13:07:35.783 [zkservermainrunner] INFO org.apache.zookeeper.server.ZooKeeperServer -- shutting down
+13:07:35.783 [zkservermainrunner] INFO org.apache.zookeeper.server.RequestThrottler -- Shutting down
+13:07:35.783 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- Draining request throttler queue
+13:07:35.784 [RequestThrottler] INFO org.apache.zookeeper.server.RequestThrottler -- RequestThrottler shutdown. Dropped 0 requests
+13:07:35.784 [zkservermainrunner] INFO org.apache.zookeeper.server.SessionTrackerImpl -- Shutting down
+13:07:35.784 [zkservermainrunner] INFO org.apache.zookeeper.server.PrepRequestProcessor -- Shutting down
+13:07:35.784 [zkservermainrunner] INFO org.apache.zookeeper.server.SyncRequestProcessor -- Shutting down
+13:07:35.784 [ProcessThread(sid:0 cport:40871):] INFO org.apache.zookeeper.server.PrepRequestProcessor -- PrepRequestProcessor exited loop!
+13:07:35.784 [SyncThread:0] INFO org.apache.zookeeper.server.SyncRequestProcessor -- SyncRequestProcessor exited!
+13:07:35.785 [zkservermainrunner] INFO org.apache.zookeeper.server.FinalRequestProcessor -- shutdown of request processor complete
+13:07:35.787 [zkservermainrunner] INFO org.apache.zookeeper.server.embedded.ZooKeeperServerEmbeddedImpl -- ZK server died. Requesting stop on JVM
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.768 s -- in fr.cytech.philosopher.ZooKeeperDiningTest
+[INFO] Running fr.cytech.philosopher.TokenStoreTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in fr.cytech.philosopher.TokenStoreTest
+[INFO] Running fr.cytech.philosopher.ProtocolFaultTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (/home/cytech/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+13:07:36.510 [SessionTracker] INFO org.apache.zookeeper.server.SessionTrackerImpl -- SessionTrackerImpl exited loop!
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.287 s -- in fr.cytech.philosopher.ProtocolFaultTest
+[INFO] Running fr.cytech.philosopher.graph.GraphHttpIntegrationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.702 s -- in fr.cytech.philosopher.graph.GraphHttpIntegrationTest
+[INFO] Running fr.cytech.philosopher.graph.GraphAlgorithmsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in fr.cytech.philosopher.graph.GraphAlgorithmsTest
+[INFO] Running fr.cytech.philosopher.graph.GraphMasterTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.153 s -- in fr.cytech.philosopher.graph.GraphMasterTest
+[INFO] Running fr.cytech.philosopher.HttpCohortTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.263 s -- in fr.cytech.philosopher.HttpCohortTest
+[INFO] Running fr.cytech.philosopher.TokenBootGuardTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in fr.cytech.philosopher.TokenBootGuardTest
+[INFO] Running fr.cytech.philosopher.PhilosopherLifecycleTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.51 s -- in fr.cytech.philosopher.PhilosopherLifecycleTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- maven-jar-plugin:3.4.2:jar (default-jar) @ philosopher-service ---
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:3.5.6:repackage (repackage) @ philosopher-service ---
+[INFO] Replacing main artifact /home/cytech/IdeaProjects/dining-philosophers/philosopher-service/target/philosopher-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cytech/IdeaProjects/dining-philosophers/philosopher-service/target/philosopher-service-1.0.0.jar.original
+[INFO] 
+[INFO] ---------------------< fr.cytech:monitor-service >----------------------
+[INFO] Building monitor-service 1.0.0                                     [5/5]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ monitor-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:compile (default-compile) @ monitor-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ monitor-service ---
+[INFO] Copying 1 resource from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.14.0:testCompile (default-testCompile) @ monitor-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.5.4:test (default-test) @ monitor-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running fr.cytech.monitor.KafkaMonitoringTest
+13:07:58.077 [main] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+13:07:58.084 [main] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+13:07:58.126 [main] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 1.21.3
+13:07:58.302 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+13:07:58.667 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+13:07:58.669 [main] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+13:07:58.698 [main] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.1.3
+  API Version: 1.52
+  Operating System: Ubuntu 24.04.3 LTS
+  Total Memory: 15448 MB
+13:07:58.740 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Creating container for image: testcontainers/ryuk:0.12.0
+13:07:58.746 [main] INFO org.testcontainers.utility.RegistryAuthLocator -- Failure when attempting to lookup auth config. Please ignore if you don't have images in an authenticated registry. Details: (dockerImageName: testcontainers/ryuk:0.12.0, configFile: /home/cytech/.docker/config.json, configEnv: DOCKER_AUTH_CONFIG). Falling back to docker-java default behaviour. Exception message: Status 404: No config supplied. Checked in order: /home/cytech/.docker/config.json (file not found), DOCKER_AUTH_CONFIG (not set)
+13:07:58.859 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 is starting: d13eb62405da617572002d6a0dbcebbdb4378c4990176899c0961b5b3d8be79a
+13:07:59.224 [main] INFO tc.testcontainers/ryuk:0.12.0 -- Container testcontainers/ryuk:0.12.0 started in PT0.483328578S
+13:07:59.232 [main] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+13:07:59.232 [main] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+13:07:59.233 [main] INFO org.testcontainers.DockerClientFactory -- ✔︎ Docker server version should be at least 1.6.0
+13:07:59.234 [main] INFO tc.apache/kafka:3.9.1 -- Creating container for image: apache/kafka:3.9.1
+13:07:59.262 [main] INFO tc.apache/kafka:3.9.1 -- Container apache/kafka:3.9.1 is starting: 4c55188445695db1d470c681e367c3f6890b6205f860a2f8b78558c1dc35852d
+13:08:05.369 [main] INFO tc.apache/kafka:3.9.1 -- Container apache/kafka:3.9.1 started in PT6.134433283S
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2026-12-08T13:08:05.939+01:00  INFO 191726 --- [monitor-service] [           main] o.a.maven.surefire.booter.ForkedBooter   : Starting ForkedBooter v3.5.4 using Java 21.0.13.1 with PID 191726 (started by cytech in /home/cytech/IdeaProjects/dining-philosophers/monitor-service)
+2026-12-08T13:08:05.942+01:00  INFO 191726 --- [monitor-service] [           main] o.a.maven.surefire.booter.ForkedBooter   : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T13:08:06.973+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-08T13:08:06.990+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T13:08:06.991+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-12-08T13:08:07.034+01:00  INFO 191726 --- [monitor-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T13:08:07.035+01:00  INFO 191726 --- [monitor-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1030 ms
+2026-12-08T13:08:07.481+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-08T13:08:07.988+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-08T13:08:08.118+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.clients.admin.AdminClientConfig    : AdminClientConfig values: 
+	auto.include.jmx.reporter = true
+	bootstrap.controllers = []
+	bootstrap.servers = [localhost:32779]
+	client.dns.lookup = use_all_dns_ips
+	client.id = monitor-service-admin-0
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = true
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-08T13:08:08.262+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-08T13:08:08.262+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-08T13:08:08.262+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796731688261
+2026-12-08T13:08:08.817+01:00  INFO 191726 --- [monitor-service] [service-admin-0] o.a.kafka.common.utils.AppInfoParser     : App info kafka.admin.client for monitor-service-admin-0 unregistered
+2026-12-08T13:08:08.827+01:00  INFO 191726 --- [monitor-service] [service-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-08T13:08:08.828+01:00  INFO 191726 --- [monitor-service] [service-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-08T13:08:08.828+01:00  INFO 191726 --- [monitor-service] [service-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-08T13:08:08.851+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 39283 (http) with context path '/'
+2026-12-08T13:08:08.879+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:32779]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = monitor-test-c194891f-7c29-4083-9604-079f55b7934f
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-08T13:08:08.918+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T13:08:08.971+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-08T13:08:08.971+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-08T13:08:08.971+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796731688971
+2026-12-08T13:08:08.983+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Subscribed to topic(s): philosopher-events
+2026-12-08T13:08:09.013+01:00  INFO 191726 --- [monitor-service] [           main] o.a.maven.surefire.booter.ForkedBooter   : Started ForkedBooter in 3.563 seconds (process running for 11.699)
+2026-12-08T13:08:09.035+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Cluster ID: 4L6g3nShT-eMCtK--X86sw
+2026-12-08T13:08:09.073+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:32779]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-08T13:08:09.075+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-08T13:08:09.084+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
+2026-12-08T13:08:09.104+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.9.1
+2026-12-08T13:08:09.105+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: f745dfdcee2b9851
+2026-12-08T13:08:09.105+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796731689104
+2026-12-08T13:08:09.118+01:00  INFO 191726 --- [monitor-service] [ad | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: 4L6g3nShT-eMCtK--X86sw
+2026-12-08T13:08:09.145+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Discovered group coordinator localhost:32779 (id: 2147483646 rack: null)
+2026-12-08T13:08:09.149+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] (Re-)joining group
+2026-12-08T13:08:09.195+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Request joining group due to: need to re-join with the given member-id: consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1-7268708e-82d6-44e6-9305-a27271b3f7ab
+2026-12-08T13:08:09.195+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] (Re-)joining group
+2026-12-08T13:08:09.232+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Successfully joined group with generation Generation{generationId=1, memberId='consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1-7268708e-82d6-44e6-9305-a27271b3f7ab', protocol='range'}
+2026-12-08T13:08:09.236+01:00  INFO 191726 --- [monitor-service] [ad | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 0 with epoch 0
+2026-12-08T13:08:09.245+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Finished assignment for group at generation 1: {consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1-7268708e-82d6-44e6-9305-a27271b3f7ab=Assignment(partitions=[philosopher-events-0, philosopher-events-1, philosopher-events-2])}
+2026-12-08T13:08:09.293+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Successfully synced group in generation Generation{generationId=1, memberId='consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1-7268708e-82d6-44e6-9305-a27271b3f7ab', protocol='range'}
+2026-12-08T13:08:09.295+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Notifying assignor about the new Assignment(partitions=[philosopher-events-0, philosopher-events-1, philosopher-events-2])
+2026-12-08T13:08:09.297+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Adding newly assigned partitions: philosopher-events-0, philosopher-events-1, philosopher-events-2
+2026-12-08T13:08:09.322+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Found no committed offset for partition philosopher-events-1
+2026-12-08T13:08:09.323+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Found no committed offset for partition philosopher-events-2
+2026-12-08T13:08:09.323+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Found no committed offset for partition philosopher-events-0
+2026-12-08T13:08:09.350+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Resetting offset for partition philosopher-events-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32779 (id: 1 rack: null)], epoch=0}}.
+2026-12-08T13:08:09.352+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Resetting offset for partition philosopher-events-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32779 (id: 1 rack: null)], epoch=0}}.
+2026-12-08T13:08:09.352+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Resetting offset for partition philosopher-events-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:32779 (id: 1 rack: null)], epoch=0}}.
+2026-12-08T13:08:09.353+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : monitor-test-c194891f-7c29-4083-9604-079f55b7934f: partitions assigned: [philosopher-events-0, philosopher-events-1, philosopher-events-2]
+2026-12-08T13:08:09.625+01:00  INFO 191726 --- [monitor-service] [           main] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2026-12-08T13:08:09.635+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-08T13:08:09.636+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-08T13:08:09.636+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-08T13:08:09.636+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-08T13:08:09.637+01:00  INFO 191726 --- [monitor-service] [           main] o.a.kafka.common.utils.AppInfoParser     : App info kafka.producer for producer-1 unregistered
+2026-12-08T13:08:09.648+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Revoke previously assigned partitions philosopher-events-0, philosopher-events-1, philosopher-events-2
+2026-12-08T13:08:09.649+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : monitor-test-c194891f-7c29-4083-9604-079f55b7934f: partitions revoked: [philosopher-events-0, philosopher-events-1, philosopher-events-2]
+2026-12-08T13:08:09.650+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Member consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1-7268708e-82d6-44e6-9305-a27271b3f7ab sending LeaveGroup request to coordinator localhost:32779 (id: 2147483646 rack: null) due to the consumer unsubscribed from all topics
+2026-12-08T13:08:09.652+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-08T13:08:09.652+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Request joining group due to: consumer pro-actively leaving the group
+2026-12-08T13:08:09.652+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Unsubscribed all topics or patterns and assigned partitions
+2026-12-08T13:08:09.654+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-08T13:08:09.655+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1, groupId=monitor-test-c194891f-7c29-4083-9604-079f55b7934f] Request joining group due to: consumer pro-actively leaving the group
+2026-12-08T13:08:09.964+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-08T13:08:09.965+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-08T13:08:09.966+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2026-12-08T13:08:09.966+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-08T13:08:09.975+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.a.kafka.common.utils.AppInfoParser     : App info kafka.consumer for consumer-monitor-test-c194891f-7c29-4083-9604-079f55b7934f-1 unregistered
+2026-12-08T13:08:09.976+01:00  INFO 191726 --- [monitor-service] [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : monitor-test-c194891f-7c29-4083-9604-079f55b7934f: Consumer stopped
+2026-12-08T13:08:09.980+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-08T13:08:09.984+01:00  INFO 191726 --- [monitor-service] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.36 s -- in fr.cytech.monitor.KafkaMonitoringTest
+[INFO] Running fr.cytech.monitor.MonitorApiTest
+2026-12-08T13:08:10.343+01:00  INFO 191726 --- [monitor-service] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [fr.cytech.monitor.MonitorApiTest]: MonitorApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-08T13:08:10.386+01:00  INFO 191726 --- [monitor-service] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration fr.cytech.monitor.MonitorApplication for test class fr.cytech.monitor.MonitorApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2026-12-08T13:08:10.477+01:00  INFO 191726 --- [monitor-service] [           main] fr.cytech.monitor.MonitorApiTest         : Starting MonitorApiTest using Java 21.0.13.1 with PID 191726 (started by cytech in /home/cytech/IdeaProjects/dining-philosophers/monitor-service)
+2026-12-08T13:08:10.478+01:00  INFO 191726 --- [monitor-service] [           main] fr.cytech.monitor.MonitorApiTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T13:08:10.874+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-08T13:08:10.876+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T13:08:10.877+01:00  INFO 191726 --- [monitor-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-12-08T13:08:10.891+01:00  INFO 191726 --- [monitor-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T13:08:10.892+01:00  INFO 191726 --- [monitor-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 411 ms
+2026-12-08T13:08:10.961+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-08T13:08:11.079+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-08T13:08:11.098+01:00  INFO 191726 --- [monitor-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 39085 (http) with context path '/'
+2026-12-08T13:08:11.105+01:00  INFO 191726 --- [monitor-service] [           main] fr.cytech.monitor.MonitorApiTest         : Started MonitorApiTest in 0.68 seconds (process running for 13.791)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/cytech/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-08T13:08:11.908+01:00  INFO 191726 --- [monitor-service] [o-auto-2-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T13:08:11.909+01:00  INFO 191726 --- [monitor-service] [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T13:08:11.911+01:00  INFO 191726 --- [monitor-service] [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.857 s -- in fr.cytech.monitor.MonitorApiTest
+[INFO] Running fr.cytech.monitor.EventJournalTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in fr.cytech.monitor.EventJournalTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- maven-jar-plugin:3.4.2:jar (default-jar) @ monitor-service ---
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:3.5.6:repackage (repackage) @ monitor-service ---
+[INFO] Replacing main artifact /home/cytech/IdeaProjects/dining-philosophers/monitor-service/target/monitor-service-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/cytech/IdeaProjects/dining-philosophers/monitor-service/target/monitor-service-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for dining-philosophers 1.0.0:
+[INFO] 
+[INFO] dining-philosophers ................................ SUCCESS [  0.005 s]
+[INFO] common ............................................. SUCCESS [  1.944 s]
+[INFO] supervisor-service ................................. SUCCESS [  1.104 s]
+[INFO] philosopher-service ................................ SUCCESS [ 30.238 s]
+[INFO] monitor-service .................................... SUCCESS [ 15.372 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  49.046 s
+[INFO] Finished at: 2026-12-08T13:08:12+01:00
+[INFO] ------------------------------------------------------------------------

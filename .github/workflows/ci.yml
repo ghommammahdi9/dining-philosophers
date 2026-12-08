@@ -2,43 +2,81 @@ name: Vérification du projet
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
-  java:
+  secrets:
+    name: Audit des secrets
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer tout l'historique Git
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scanner l'historique avec Gitleaks
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" \
+            -v "$GITHUB_WORKSPACE:/repo:ro" \
+            zricethezav/gitleaks:v8.24.3@sha256:e1b35e12a8c6fa8901f060459cfb6b2fc4c484d3afbe3b029733a3bbfab07055 \
+            git /repo --log-opts=--all --redact --no-banner
+
+  java:
+    name: Compilation et tests Java
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
     env:
       RUN_KAFKA_TESTS: "true"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - name: Récupérer les sources
+        uses: actions/checkout@v4
+      - name: Installer Java 17 et mettre Maven en cache
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
           cache: maven
-      - run: mvn -B verify
-      - uses: actions/upload-artifact@v4
+      - name: Compiler, tester et empaqueter
+        run: mvn -B verify
+      - name: Conserver les rapports de tests
+        uses: actions/upload-artifact@v4
         if: always()
         with:
           name: rapports-tests
           path: '**/target/surefire-reports/'
+          retention-days: 7
+
   images:
+    name: Image ${{ matrix.module }}
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     strategy:
+      fail-fast: false
       matrix:
         module: [philosopher-service, supervisor-service, monitor-service]
     steps:
-      - uses: actions/checkout@v4
-      - run: docker build --build-arg MODULE=${{ matrix.module }} -t dining-${{ matrix.module }}:ci .
+      - name: Récupérer les sources
+        uses: actions/checkout@v4
+      - name: Construire l'image sans publication
+        run: docker build --build-arg MODULE=${{ matrix.module }} -t dining-${{ matrix.module }}:ci .
+
   deployment-config:
+    name: Configurations Docker et Kubernetes
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - run: EPOCH=ci-validation docker compose config --quiet
-      - uses: actions/setup-python@v5
+      - name: Récupérer les sources
+        uses: actions/checkout@v4
+      - name: Valider Docker Compose
+        run: EPOCH=ci-validation docker compose config --quiet
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validation stricte des schémas Kubernetes
+      - name: Valider les schémas Kubernetes
         run: |
           python -m pip install -r scripts/requirements-validation.txt
           python scripts/validate-configs.py

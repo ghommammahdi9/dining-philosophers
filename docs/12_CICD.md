@@ -77,3 +77,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/validate-configs.py
 EPOCH=validation docker compose config --quiet
 ```
+
+## Publication privée et exécution distante
+
+Le workflow comprend maintenant un audit Gitleaks de l'historique et `workflow_dispatch` pour son lancement manuel. Les quatre définitions produisent six jobs effectifs avec la matrice des trois images. Le [guide GitHub Actions](GITHUB_ACTIONS.md) détaille chaque étape, les permissions, les commandes, les artefacts et le diagnostic des échecs. Le [rapport de publication](RESULTATS_GITHUB_ACTIONS.md) distingue les opérations réellement exécutées des procédures à suivre.

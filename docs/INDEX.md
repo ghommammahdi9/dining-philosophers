@@ -28,3 +28,7 @@ Commencer par le guide15 pour exécuter, puis les chapitres01 à08 pour comprend
 - [Bilan de mission](BILAN_MISSION.md)
 - [Arborescence](ARBORESCENCE.md)
 - [Sujet original](source/projet.pdf)
+
+- [Publication privée et guide GitHub Actions](GITHUB_ACTIONS.md)
+- [Audit de sécurité avant publication](AUDIT_SECURITE_GITHUB.md)
+- [État réel de la publication et de la CI distante](RESULTATS_GITHUB_ACTIONS.md)

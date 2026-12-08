@@ -37,3 +37,5 @@ Les versions naïve et sans verrou contiennent des erreurs intentionnelles pour 
 Lire [l'audit](docs/AUDIT.md), [les résultats réellement exécutés](docs/RESULTATS_TESTS.md), [le guide débutant](docs/15_GUIDE_EXECUTION.md), [le protocole](docs/05_PROTOCOLE_JETONS.md) et [la préparation à la soutenance](docs/18_PREPARATION_SOUTENANCE.md). La documentation complète est dans `docs/` ; commencer par le guide, puis les chapitres 01 à 20.
 
 [Bilan complet de mission](docs/BILAN_MISSION.md) · [Index des cours](docs/INDEX.md) · [Arborescence](docs/ARBORESCENCE.md).
+
+Pour la publication privée, le déclenchement manuel et la lecture des six jobs CI : [guide GitHub Actions](docs/GITHUB_ACTIONS.md), [audit de sécurité](docs/AUDIT_SECURITE_GITHUB.md) et [résultats distants](docs/RESULTATS_GITHUB_ACTIONS.md).

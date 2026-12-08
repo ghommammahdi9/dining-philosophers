@@ -6,3 +6,18 @@
 __pycache__/
 *.pyc
 .venv/
+# Identifiants et clés locaux : ne jamais les versionner.
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials*.json
+/secrets/
+/.ssh/
+/.aws/
+*.cookies

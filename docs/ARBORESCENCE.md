@@ -36,11 +36,15 @@ docs/19_RAPPORT_TECHNIQUE.md
 docs/20_GLOSSAIRE.md
 docs/ARBORESCENCE.md
 docs/AUDIT.md
+docs/AUDIT_SECURITE_GITHUB.md
 docs/BILAN_MISSION.md
+docs/GITHUB_ACTIONS.md
 docs/INDEX.md
+docs/RESULTATS_GITHUB_ACTIONS.md
 docs/RESULTATS_TESTS.md
 docs/source/projet.pdf
 docs/source/projet.txt
+docs/superpowers/plans/2026-12-08-publication-github.md
 docs/superpowers/plans/2026-12-08-realisation.md
 k8s/all.yaml
 monitor-service/pom.xml
