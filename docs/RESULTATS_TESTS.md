@@ -60,7 +60,7 @@ Le contrôle des ports du script local a été corrigé : `SO_REUSEADDR` disting
 
 ## Benchmarks de graphes : mesures réelles
 
-Commande depuis la racine, avec Master accessible sur l'hôte et Workers nommés sur le réseau Compose :
+Commande depuis la racine, avec Master accessible sur l'hôte et Workers nommés sur le réseau    Compose :
 
 ```bash
 python3 scripts/benchmark.py \

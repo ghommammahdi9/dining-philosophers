@@ -1,5 +1,7 @@
 # Le dîner des philosophes en microservices
 
+Le [guide pédagogique complet et préparation à la soutenance](GUIDE_COMPLET_PROJET.md) rassemble architecture, lecture du code, six scénarios, commandes, tests, questions et parcours de révision.
+
 Projet pédagogique Java 17, Spring Boot et Maven, réalisé à partir des six pages du [sujet original](docs/source/projet.pdf). Les TP existants dans `tp2-spring`, `tp3-kafka` et `tp5-resilience` ont été conservés sans modification.
 
 Quatre modules : `common`, `philosopher-service`, `supervisor-service`, `monitor-service`. Chaque philosophe est un processus autonome, héberge son jeton et peut servir de Master ou de Worker pour les graphes. Le protocole de jetons utilise HTTP ; Kafka transporte les événements d'observation.
